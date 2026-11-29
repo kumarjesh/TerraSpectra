@@ -1,0 +1,30 @@
+{
+  "type": "FeatureCollection",
+  "name": "TerraSpectra_Week3_Hybrid_Risk_Zones",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "ZONE-B4-HYBRID",
+        "model": "Hybrid 3D-CNN + Vision Transformer",
+        "risk_classification": "Pre-Symptomatic Fungal Outbreak (Tier 3)",
+        "affected_acres": 4.4,
+        "recommended_action": "Variable-rate targeted bio-fungicide spray",
+        "chemical_savings_percentage": 99.5,
+        "lead_time_weeks": 3
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [76.2185, 30.7035],
+            [76.2205, 30.7035],
+            [76.2205, 30.7015],
+            [76.2185, 30.7015],
+            [76.2185, 30.7035]
+          ]
+        ]
+      }
+    }
+  ]
+}

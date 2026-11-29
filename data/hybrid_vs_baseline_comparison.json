@@ -1,0 +1,26 @@
+{
+  "farm_name": "Punjab 1,000-Acre Agricultural Monitoring AOI (India)",
+  "total_monitored_acres": 1000.0,
+  "affected_acres_identified": 4.4,
+  "models": {
+    "week_2_baseline": {
+      "name": "Balanced Random Forest (16 PCA Components)",
+      "spatial_context": "None (Pixel-wise independent)",
+      "disease_f1_score": 90.23,
+      "noise_resilience": "Susceptible to isolated pixel false positives along tractor tracks",
+      "inference_time_ms_tile": 8.2
+    },
+    "week_3_hybrid": {
+      "name": "Hybrid 3D-CNN + Vision Transformer (ViT)",
+      "spatial_context": "16x16 Local Canopy Neighborhood",
+      "disease_f1_score": 94.15,
+      "noise_resilience": "High (3D convolutions suppress single-pixel leaf noise)",
+      "inference_time_ms_tile": 22.4
+    }
+  },
+  "agronomic_impact": {
+    "forecast_lead_time": "3 Weeks Prior to Visible Foliar Chlorosis",
+    "chemical_reduction_rate": "99.5%",
+    "top_biophysical_signal": "PC2 Red-Edge Blue Shift (706.8 nm vs 726.0 nm)"
+  }
+}
