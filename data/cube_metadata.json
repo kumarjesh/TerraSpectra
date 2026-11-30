@@ -1,6 +1,6 @@
 {
-  "dataset_name": "TerraSpectra Salinas Valley Hyperspectral Simulation",
-  "sensor": "NASA Hyperion Analog",
+  "dataset_name": "TerraSpectra Punjab Agricultural Monitoring Simulation (1,000-Acre AOI, India)",
+  "sensor": "NASA Hyperion / AVIRIS-NG India Analog",
   "crs": "EPSG:4326",
   "num_bands": 220,
   "wavelengths_nm": [
@@ -231,27 +231,27 @@
     512
   ],
   "pixel_resolution_deg": [
-    4.39453125e-05,
-    3.5546875e-05
+    0.000041015625,
+    0.000035546875
   ],
   "approx_ground_resolution_meters": 3.93,
   "affine_geotransform": [
-    -121.66675000000001,
-    4.39453125e-05,
+    76.1895,
+    0.000041015625,
     0.0,
-    36.6868,
+    30.7591,
     0.0,
-    -3.5546875e-05
+    -0.000035546875
   ],
   "center_coordinates": {
-    "lat": 36.6777,
-    "lon": -121.6555
+    "lat": 30.7500,
+    "lon": 76.2000
   },
   "bounding_box": {
-    "min_lon": -121.66675000000001,
-    "max_lon": -121.64425000000001,
-    "min_lat": 36.6686,
-    "max_lat": 36.6868
+    "min_lon": 76.1895,
+    "max_lon": 76.2105,
+    "min_lat": 30.7409,
+    "max_lat": 30.7591
   },
   "classes": {
     "0": "Non-crop / Access Roads",
@@ -265,8 +265,8 @@
       245
     ],
     "center_gps": [
-      36.680223828125,
-      -121.65598339843751
+      30.75252,
+      76.19955
     ]
   }
 }

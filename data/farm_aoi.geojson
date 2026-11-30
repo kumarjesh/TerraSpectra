@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "name": "Salinas Valley Farm 1000-Acre AOI",
+  "name": "Punjab Farm 1000-Acre AOI (India)",
   "crs": {
     "type": "name",
     "properties": {
@@ -11,10 +11,11 @@
     {
       "type": "Feature",
       "properties": {
-        "feature_id": "farm_boundary_salinas_01",
-        "name": "Rancho Salinas Agricultural Parcel 04",
+        "feature_id": "farm_boundary_punjab_01",
+        "name": "Punjab Commercial Agricultural Farmland (1,000-Acre Parcel)",
         "total_acreage": 1000.0,
-        "crop_type": "Lettuce / Brassica",
+        "crop_type": "Wheat / Paddy / Mustard",
+        "location": "Khanna-Samrala Rural Agricultural Expanse, Punjab, India",
         "status": "Monitored",
         "crs": "EPSG:4326"
       },
@@ -22,26 +23,11 @@
         "type": "Polygon",
         "coordinates": [
           [
-            [
-              -121.66675000000001,
-              36.6868
-            ],
-            [
-              -121.64425000000001,
-              36.6868
-            ],
-            [
-              -121.64425000000001,
-              36.6686
-            ],
-            [
-              -121.66675000000001,
-              36.6686
-            ],
-            [
-              -121.66675000000001,
-              36.6868
-            ]
+            [76.1895, 30.7591],
+            [76.2105, 30.7591],
+            [76.2105, 30.7409],
+            [76.1895, 30.7409],
+            [76.1895, 30.7591]
           ]
         ]
       }
@@ -51,7 +37,7 @@
       "properties": {
         "feature_id": "infection_zone_05a",
         "name": "Predicted Pre-Symptomatic Fungal Cluster",
-        "acreage_at_risk": 5.2,
+        "acreage_at_risk": 4.4,
         "severity": "High (Pre-Symptomatic)",
         "lead_time": "3 Weeks Before Visible Symptoms",
         "recommended_action": "Hyper-targeted preventative bio-fungicide spray"
@@ -60,26 +46,11 @@
         "type": "Polygon",
         "coordinates": [
           [
-            [
-              -121.65683339843751,
-              36.680903828125004
-            ],
-            [
-              -121.65513339843751,
-              36.680903828125004
-            ],
-            [
-              -121.65513339843751,
-              36.679543828125
-            ],
-            [
-              -121.65683339843751,
-              36.679543828125
-            ],
-            [
-              -121.65683339843751,
-              36.680903828125004
-            ]
+            [76.1985, 30.7535],
+            [76.2005, 30.7535],
+            [76.2005, 30.7515],
+            [76.1985, 30.7515],
+            [76.1985, 30.7535]
           ]
         ]
       }

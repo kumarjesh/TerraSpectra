@@ -1,5 +1,6 @@
 {
-  "farm_id": "salinas_valley_01",
+  "farm_id": "punjab_agricultural_01",
+  "farm_name": "Punjab 1,000-Acre Agricultural Farmland AOI (India)",
   "total_monitored_acres": 1000.0,
   "acreage_at_risk": 4.4,
   "percent_canopy_affected": 0.44,
@@ -12,8 +13,8 @@
     "name": "Zone B4 - Central Infection Cluster",
     "acreage": 4.4,
     "center_gps": [
-      36.680223828125,
-      -121.65598339843751
+      30.75252,
+      76.19955
     ],
     "recommended_action": "Hyper-targeted preventative bio-fungicide application (Zone B4 only)",
     "estimated_chemical_savings": "99.5% reduction vs full 1,000-acre blanket spray"
