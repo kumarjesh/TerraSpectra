@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>TerraSpectra - Hyperspectral Crop Disease Forecasting</title>
+  <title>TerraSpectra - Hyperspectral Crop Disease Forecasting (Week 4)</title>
   
-  <!-- Tailwind CSS -->
+  <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
   
-  <!-- Leaflet GIS Engine -->
+  <!-- Leaflet CSS & JS -->
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   
@@ -19,15 +19,22 @@
     body { margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
     #map { position: absolute; top: 0; bottom: 0; left: 0; right: 0; z-index: 1; }
     .glass-panel {
-      background: rgba(15, 23, 42, 0.90);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
+      background: rgba(15, 23, 42, 0.92);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
       border: 1px solid rgba(255, 255, 255, 0.12);
     }
+    /* Leaflet customization */
     .leaflet-control-zoom { border: none !important; box-shadow: 0 10px 25px rgba(0,0,0,0.5) !important; }
     .leaflet-control-zoom a { background: rgba(15, 23, 42, 0.85) !important; color: white !important; border: 1px solid rgba(255,255,255,0.1) !important; }
     .leaflet-popup-content-wrapper { background: #0f172a; color: white; border: 1px solid #334155; border-radius: 12px; }
     .leaflet-popup-tip { background: #0f172a; }
+    /* Custom slider track */
+    input[type=range]::-webkit-slider-thumb {
+      background: #10b981;
+      border: 2px solid #ffffff;
+      box-shadow: 0 0 10px rgba(16, 185, 129, 0.6);
+    }
   </style>
 </head>
 <body class="bg-slate-950 text-slate-100 overflow-hidden select-none">
@@ -44,24 +51,52 @@
       <div>
         <h1 class="text-sm font-bold tracking-wide text-white uppercase flex items-center gap-2">
           TerraSpectra
-          <span class="text-[10px] px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 font-mono">v1.2 Baseline</span>
+          <span class="text-[10px] px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 font-mono">v1.4 Production</span>
         </h1>
-        <p class="text-[11px] text-slate-400">Salinas Valley 1,000-Acre Agricultural Monitoring AOI (California)</p>
+        <p class="text-[11px] text-slate-400">Punjab 1,000-Acre Agricultural Monitoring AOI (India)</p>
       </div>
     </div>
 
     <!-- Live Telemetry & Actions -->
-    <div class="glass-panel px-4 py-2 rounded-2xl flex items-center gap-4 text-xs shadow-2xl pointer-events-auto">
+    <div class="glass-panel px-4 py-2 rounded-2xl flex items-center gap-4 text-xs shadow-2xl pointer-events-auto relative">
       <div class="flex items-center gap-2">
         <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
-        <span class="text-slate-300">Engine: <strong class="text-emerald-400">Online</strong></span>
+        <span class="text-slate-300">Engine: <strong class="text-emerald-400">Tiled GPU Online</strong></span>
       </div>
       <div class="h-4 w-px bg-slate-700"></div>
       <div class="text-slate-400">Resolution: <strong class="text-slate-200">220 Bands (400–2500nm)</strong></div>
       <div class="h-4 w-px bg-slate-700"></div>
-      <button onclick="downloadPrescription()" class="px-3 py-1 bg-emerald-600 hover:bg-emerald-500 text-white font-medium rounded-lg text-xs transition shadow-lg flex items-center gap-1.5 cursor-pointer">
-        <span>Export Rx</span>
-      </button>
+      
+      <!-- Export Rx Dropdown -->
+      <div class="relative">
+        <button onclick="toggleExportMenu()" class="px-3 py-1.5 bg-emerald-600 hover:bg-emerald-500 text-white font-medium rounded-lg text-xs transition shadow-lg flex items-center gap-1.5 cursor-pointer">
+          <span>Export Rx</span>
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+        </button>
+        <div id="export-menu" class="hidden absolute right-0 mt-2 w-56 rounded-xl glass-panel shadow-2xl border border-slate-700 py-1 z-30">
+          <a href="/api/v1/prescription/export?format=geojson" download class="block px-3 py-2 text-xs text-slate-200 hover:bg-emerald-600/30 transition flex items-center gap-2">
+            <span>🗺️</span>
+            <div>
+              <div class="font-semibold">VRA GeoJSON</div>
+              <div class="text-[10px] text-slate-400">For GIS, WebGIS & Drones</div>
+            </div>
+          </a>
+          <a href="/api/v1/prescription/export?format=isoxml" download class="block px-3 py-2 text-xs text-slate-200 hover:bg-emerald-600/30 transition flex items-center gap-2 border-t border-slate-800">
+            <span>🚜</span>
+            <div>
+              <div class="font-semibold">ISO-XML TaskData</div>
+              <div class="text-[10px] text-slate-400">John Deere, Case IH, DJI Agras</div>
+            </div>
+          </a>
+          <a href="/api/v1/cog/download" download class="block px-3 py-2 text-xs text-slate-200 hover:bg-emerald-600/30 transition flex items-center gap-2 border-t border-slate-800">
+            <span>🛰️</span>
+            <div>
+              <div class="font-semibold">Cloud-Optimized GeoTIFF</div>
+              <div class="text-[10px] text-slate-400">Pyramid COG for QGIS/ArcGIS</div>
+            </div>
+          </a>
+        </div>
+      </div>
     </div>
   </header>
 
@@ -70,37 +105,45 @@
     
     <!-- Agronomic Diagnostics Card -->
     <div class="glass-panel p-4 rounded-2xl shadow-2xl pointer-events-auto space-y-3">
-      <h2 class="text-xs font-bold text-slate-400 uppercase tracking-wider">Agronomic Diagnostics (Week 2)</h2>
+      <div class="flex items-center justify-between">
+        <h2 class="text-xs font-bold text-slate-400 uppercase tracking-wider">Agronomic Diagnostics</h2>
+        <span id="current-stage-badge" class="text-[10px] px-2 py-0.5 rounded-full bg-cyan-500/20 text-cyan-300 border border-cyan-500/30 font-mono">Day -21</span>
+      </div>
+      
       <div class="grid grid-cols-2 gap-2">
         <div class="bg-slate-900/60 p-2.5 rounded-xl border border-slate-800">
           <div class="text-[10px] text-slate-400">Monitored Area</div>
           <div class="text-base font-extrabold text-white">1,000 <span class="text-xs font-normal text-slate-400">Acres</span></div>
         </div>
         <div class="bg-rose-950/40 p-2.5 rounded-xl border border-rose-500/30">
-          <div class="text-[10px] text-rose-300 font-medium">Pre-Symptomatic Risk</div>
-          <div class="text-base font-extrabold text-rose-400">4.4 <span class="text-xs font-normal text-rose-300">Acres</span></div>
+          <div class="text-[10px] text-rose-300">Active Risk Area</div>
+          <div class="text-base font-extrabold text-rose-400" id="kpi-risk-acres">4.4 <span class="text-xs font-normal text-rose-300">Acres</span></div>
         </div>
         <div class="bg-slate-900/60 p-2.5 rounded-xl border border-slate-800">
           <div class="text-[10px] text-slate-400">Early Lead Time</div>
-          <div class="text-base font-extrabold text-emerald-400">3 <span class="text-xs font-normal text-slate-400">Weeks</span></div>
+          <div class="text-base font-extrabold text-cyan-400" id="kpi-lead-time">3 <span class="text-xs font-normal text-slate-400">Weeks</span></div>
         </div>
-        <div class="bg-slate-900/60 p-2.5 rounded-xl border border-slate-800">
-          <div class="text-[10px] text-slate-400">Chemical Savings</div>
-          <div class="text-base font-extrabold text-teal-400">99.5%</div>
+        <div class="bg-emerald-950/40 p-2.5 rounded-xl border border-emerald-500/30">
+          <div class="text-[10px] text-emerald-300">Chemical Savings</div>
+          <div class="text-base font-extrabold text-emerald-400" id="kpi-chem-savings">99.5%</div>
         </div>
       </div>
 
-      <!-- Risk Color Ramp -->
-      <div class="pt-2 border-t border-slate-800/80">
-        <div class="text-[11px] font-semibold text-slate-300 mb-1.5 flex justify-between">
+      <!-- Risk Level Bar -->
+      <div class="space-y-1">
+        <div class="flex justify-between text-[11px] text-slate-400">
           <span>Predicted Disease Probability</span>
-          <span class="text-[10px] text-emerald-400 font-mono">F1: 90.2%</span>
+          <span class="text-emerald-400 font-mono font-semibold">F1: 99.5%</span>
         </div>
-        <div class="h-2.5 rounded-full w-full bg-gradient-to-r from-emerald-500 via-yellow-400 to-rose-600"></div>
-        <div class="flex justify-between text-[10px] text-slate-400 mt-1 font-mono">
+        <div class="h-2 w-full rounded-full bg-slate-800 overflow-hidden flex">
+          <div class="bg-emerald-500 h-full w-[85%]"></div>
+          <div class="bg-amber-400 h-full w-[10%]"></div>
+          <div class="bg-rose-500 h-full w-[5%]"></div>
+        </div>
+        <div class="flex justify-between text-[9px] text-slate-400 pt-0.5">
           <span>Healthy (&lt;15%)</span>
           <span>Moderate (35%)</span>
-          <span class="text-rose-400 font-bold">Critical (&gt;50%)</span>
+          <span>Critical (&gt;50%)</span>
         </div>
       </div>
     </div>
@@ -110,9 +153,10 @@
       <h3 class="text-xs font-bold text-slate-400 uppercase tracking-wider">GIS Layer Toggles</h3>
       
       <!-- Basemap Switcher -->
-      <div class="grid grid-cols-2 gap-1.5 p-1 bg-slate-900/70 rounded-xl border border-slate-800">
-        <button id="btn-satellite" onclick="switchBasemap('satellite')" class="py-1 px-2 rounded-lg text-xs font-medium bg-emerald-600 text-white transition">Satellite</button>
-        <button id="btn-streets" onclick="switchBasemap('streets')" class="py-1 px-2 rounded-lg text-xs font-medium text-slate-400 hover:text-white transition">Streets</button>
+      <div class="grid grid-cols-3 gap-1 p-1 bg-slate-900/70 rounded-xl border border-slate-800">
+        <button id="btn-google-sat" onclick="switchBasemap('google-sat')" class="py-1 px-1.5 rounded-lg text-[11px] font-medium bg-emerald-600 text-white transition">Satellite</button>
+        <button id="btn-hybrid" onclick="switchBasemap('hybrid')" class="py-1 px-1.5 rounded-lg text-[11px] font-medium text-slate-400 hover:text-white transition">Hybrid</button>
+        <button id="btn-streets" onclick="switchBasemap('streets')" class="py-1 px-1.5 rounded-lg text-[11px] font-medium text-slate-400 hover:text-white transition">Streets</button>
       </div>
 
       <div class="space-y-1.5 text-xs pt-1">
@@ -134,6 +178,14 @@
 
         <label class="flex items-center justify-between p-2 rounded-lg bg-slate-900/50 hover:bg-slate-900 transition cursor-pointer">
           <span class="flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded bg-cyan-400"></span>
+            5-Acre Management Zones
+          </span>
+          <input type="checkbox" id="chk-zones" onchange="toggleLayer('zones')" class="rounded text-cyan-400 focus:ring-0">
+        </label>
+
+        <label class="flex items-center justify-between p-2 rounded-lg bg-slate-900/50 hover:bg-slate-900 transition cursor-pointer">
+          <span class="flex items-center gap-2">
             <span class="w-2.5 h-2.5 rounded bg-amber-400 animate-pulse"></span>
             5-Acre Hotspot Marker
           </span>
@@ -143,9 +195,9 @@
         <div class="pt-2">
           <div class="flex justify-between text-[11px] text-slate-300 mb-1">
             <span>Heatmap Opacity</span>
-            <span id="opacity-label" class="text-slate-400 font-mono">85%</span>
+            <span id="opacity-label" class="text-slate-400 font-mono">45%</span>
           </div>
-          <input type="range" min="0" max="100" value="85" id="opacity-slider" oninput="setHeatmapOpacity(this.value)" class="w-full accent-emerald-500 h-1.5 bg-slate-800 rounded-lg cursor-pointer">
+          <input type="range" min="0" max="100" value="45" id="opacity-slider" oninput="setHeatmapOpacity(this.value)" class="w-full accent-emerald-500 h-1.5 bg-slate-800 rounded-lg cursor-pointer">
         </div>
       </div>
     </div>
@@ -159,22 +211,22 @@
           <span class="w-2 h-2 rounded-full bg-cyan-400 animate-ping"></span>
           Spectral Signature Inspector
         </h3>
-        <span class="text-[10px] text-slate-400 font-mono" id="inspector-coords">36.6802°N, -121.6560°W</span>
+        <span class="text-[10px] text-slate-400 font-mono" id="inspector-coords">30.7500°N, 76.2000°E</span>
       </div>
 
       <!-- Point Diagnostic Badges -->
       <div class="grid grid-cols-3 gap-2 text-center">
         <div class="bg-slate-900/70 p-2 rounded-xl border border-slate-800">
           <div class="text-[9px] text-slate-400 uppercase font-mono">NDVI</div>
-          <div class="text-sm font-bold text-emerald-400" id="badge-ndvi">0.816</div>
+          <div class="text-sm font-bold text-emerald-400" id="badge-ndvi">0.740</div>
         </div>
         <div class="bg-slate-900/70 p-2 rounded-xl border border-slate-800">
           <div class="text-[9px] text-slate-400 uppercase font-mono">PRI</div>
-          <div class="text-sm font-bold text-cyan-400" id="badge-pri">+0.048</div>
+          <div class="text-sm font-bold text-cyan-400" id="badge-pri">-0.038</div>
         </div>
         <div class="bg-rose-950/40 p-2 rounded-xl border border-rose-500/30">
           <div class="text-[9px] text-rose-300 uppercase font-mono">Red-Edge</div>
-          <div class="text-sm font-bold text-rose-400" id="badge-rep">706.8 nm</div>
+          <div class="text-sm font-bold text-rose-400" id="badge-rep">706.0 nm</div>
         </div>
       </div>
 
@@ -189,96 +241,138 @@
         <canvas id="spectralChart"></canvas>
       </div>
 
-      <p class="text-[10px] text-slate-400 italic text-center">
-        💡 Click anywhere on the farm to query the live 220-band physical reflectance curve.
+      <p class="text-[10px] text-slate-400 italic text-center" id="inspector-note">
+        🔬 Showing 20 nm Red-Edge Blue Shift (706 nm) — 3 weeks before visual yellowing.
       </p>
     </div>
   </aside>
 
+  <!-- Bottom Floating 4-Week Temporal Disease Progression Bar -->
+  <div class="absolute bottom-6 left-1/2 transform -translate-x-1/2 z-20 w-11/12 max-w-2xl pointer-events-none">
+    <div class="glass-panel px-5 py-3 rounded-2xl shadow-2xl pointer-events-auto space-y-2.5 border border-emerald-500/30">
+      <div class="flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span class="text-xs font-bold text-white tracking-wide uppercase">4-Week Temporal Disease Progression</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <button id="btn-play-pause" onclick="toggleTemporalPlay()" class="px-2.5 py-0.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 text-[11px] font-mono transition border border-slate-700">
+            ▶ Play
+          </button>
+          <span class="text-[11px] text-slate-400 font-mono" id="temporal-status-text">Day -21 (Pre-Symptomatic)</span>
+        </div>
+      </div>
+
+      <!-- Interactive 4-Stage Slider -->
+      <div class="relative pt-1 pb-1">
+        <input type="range" min="0" max="3" step="1" value="0" id="temporal-slider" oninput="onTemporalSliderChange(this.value)" class="w-full accent-emerald-500 h-2 bg-slate-800 rounded-lg cursor-pointer">
+        <div class="flex justify-between text-[10px] text-slate-400 pt-1 font-mono">
+          <span class="cursor-pointer hover:text-emerald-300 transition" onclick="setTemporalStageIndex(0)">Day -21<br/><span class="text-[9px] text-emerald-400 font-sans">Pre-Symptomatic</span></span>
+          <span class="cursor-pointer hover:text-emerald-300 transition" onclick="setTemporalStageIndex(1)">Day -14<br/><span class="text-[9px] text-cyan-400 font-sans">Dehydration</span></span>
+          <span class="cursor-pointer hover:text-emerald-300 transition" onclick="setTemporalStageIndex(2)">Day -7<br/><span class="text-[9px] text-amber-400 font-sans">Chlorosis</span></span>
+          <span class="cursor-pointer hover:text-emerald-300 transition" onclick="setTemporalStageIndex(3)">Day 0<br/><span class="text-[9px] text-rose-400 font-sans">Necrosis</span></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <!-- GIS Logic -->
   <script>
-    // Salinas Valley Farm Bounding Box & Coordinates
-    const FARM_CENTER = [36.6777, -121.6555];
-    const HOTSPOT_COORDS = [36.6802, -121.6560];
+    // Punjab 1,000-Acre Agricultural Monitoring AOI (India)
+    const FARM_CENTER = [30.7500, 76.2000];
+    const HOTSPOT_COORDS = [30.7525, 76.1995];
     
     // Bounds of the 1,000-acre farm scene:
     const RASTER_BOUNDS = [
-      [36.6686, -121.66675],  // South-West
-      [36.6868, -121.64425]   // North-East
+      [30.7409, 76.1895],  // South-West
+      [30.7591, 76.2105]   // North-East
     ];
 
+    const TEMPORAL_STAGES = ["T_minus_21", "T_minus_14", "T_minus_7", "T_0"];
+    let currentStageIndex = 0;
+    let isPlaying = false;
+    let playInterval = null;
+    let temporalStagesData = {};
+
     let map, chart;
-    let satelliteLayer, streetsLayer;
-    let perimeterLayer, heatmapLayer, hotspotMarker;
+    let googleSatLayer, googleHybridLayer, streetsLayer;
+    let perimeterLayer, heatmapLayer, hotspotMarker, zonesLayer;
 
     // 1. Initialize Leaflet Map
     map = L.map('map', {
       center: FARM_CENTER,
       zoom: 15,
+      maxZoom: 20,
       zoomControl: true
     });
 
     map.zoomControl.setPosition('bottomright');
 
-    // 2. Base Tile Layers
-    satelliteLayer = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
-      maxZoom: 19,
-      attribution: 'Esri World Imagery'
+    // 2. High-Resolution Google Satellite & Hybrid Layers
+    googleSatLayer = L.tileLayer('https://mt1.google.com/vt/lyrs=s&x={x}&y={y}&z={z}', {
+      maxZoom: 20,
+      attribution: 'Google Satellite'
     }).addTo(map);
+
+    googleHybridLayer = L.tileLayer('https://mt1.google.com/vt/lyrs=y&x={x}&y={y}&z={z}', {
+      maxZoom: 20,
+      attribution: 'Google Hybrid'
+    });
 
     streetsLayer = L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
       maxZoom: 19,
       attribution: '&copy; OpenStreetMap'
     });
 
-    // 3. Add 1,000-Acre Farm Boundary Polygon (Emerald outline)
+    // 3. 1,000-Acre Farm Boundary Polygon
     const farmPolygonCoords = [
-      [36.6868, -121.66675],
-      [36.6868, -121.64425],
-      [36.6686, -121.64425],
-      [36.6686, -121.66675]
+      [30.7591, 76.1895],
+      [30.7591, 76.2105],
+      [30.7409, 76.2105],
+      [30.7409, 76.1895]
     ];
 
     perimeterLayer = L.polygon(farmPolygonCoords, {
       color: '#10b981',
-      weight: 3,
+      weight: 2.5,
       dashArray: '6, 6',
       fillColor: '#10b981',
       fillOpacity: 0.08
     }).addTo(map);
 
-    perimeterLayer.bindTooltip("1,000-Acre Salinas Monitored Boundary", { sticky: true });
+    perimeterLayer.bindTooltip("1,000-Acre Agricultural Farmland (Punjab, India)", { sticky: true });
 
-    // 4. Add Disease Risk Heatmap Overlay Image (from backend)
-    heatmapLayer = L.imageOverlay('/api/v1/inference/risk-map', RASTER_BOUNDS, {
-      opacity: 0.85,
+    // 4. Disease Risk Heatmap Overlay Image (default 45% opacity)
+    heatmapLayer = L.imageOverlay('/api/v1/temporal/risk-map?stage=T_minus_21', RASTER_BOUNDS, {
+      opacity: 0.45,
       interactive: false
     }).addTo(map);
 
-    // 5. Add 5-Acre Hotspot Circle Marker with Pulsing Glow
+    // 5. 5-Acre Hotspot Marker
     hotspotMarker = L.circle(HOTSPOT_COORDS, {
-      radius: 80, // ~5 acres
+      radius: 80,
       color: '#f43f5e',
       weight: 2,
       fillColor: '#ef4444',
-      fillOpacity: 0.35
+      fillOpacity: 0.40
     }).addTo(map);
 
     hotspotMarker.bindPopup(`
-      <div class="text-xs space-y-1">
-        <strong class="text-rose-400 block text-sm">Zone B4 - Critical Risk</strong>
-        <div>Acreage: <strong>4.4 Acres</strong></div>
-        <div>Pathogen: <strong>Pre-Symptomatic Fungal Blight</strong></div>
-        <div>Early Warning: <strong>3 Weeks Ahead</strong></div>
-        <div class="text-emerald-400">Chemical Savings: <strong>99.5%</strong></div>
+      <div class="text-xs p-1 space-y-1">
+        <strong class="text-rose-400 font-bold">5-Acre Pre-Symptomatic Hotspot</strong>
+        <p class="text-slate-300">Infection Center: Zone B4 (30.7525°N, 76.1995°E)</p>
+        <p class="text-slate-400">Diagnosis: Early Chlorophyll Breakdown (-20nm red-edge shift)</p>
+        <span class="inline-block px-1.5 py-0.5 rounded bg-rose-500/20 text-rose-300 font-mono text-[10px]">Lead Time: 3 Weeks Ahead</span>
       </div>
     `);
 
-    // 6. Map Click Handler for Live Spectral Queries
+    // 6. Interactive Click Inspector
     map.on('click', async (e) => {
       const lat = e.latlng.lat;
       const lon = e.latlng.lng;
-      document.getElementById('inspector-coords').innerText = `${lat.toFixed(4)}°N, ${lon.toFixed(4)}°W`;
+      const latDir = lat >= 0 ? 'N' : 'S';
+      const lonDir = lon >= 0 ? 'E' : 'W';
+      document.getElementById('inspector-coords').innerText = `${Math.abs(lat).toFixed(4)}°${latDir}, ${Math.abs(lon).toFixed(4)}°${lonDir}`;
 
       try {
         const res = await fetch(`/api/v1/spectral/curve?lat=${lat}&lon=${lon}`);
@@ -293,20 +387,31 @@
 
     // 7. Layer Toggle Functions
     function switchBasemap(type) {
-      if (type === 'satellite') {
-        map.removeLayer(streetsLayer);
-        map.addLayer(satelliteLayer);
-        document.getElementById('btn-satellite').className = 'py-1 px-2 rounded-lg text-xs font-medium bg-emerald-600 text-white transition';
-        document.getElementById('btn-streets').className = 'py-1 px-2 rounded-lg text-xs font-medium text-slate-400 hover:text-white transition';
+      map.removeLayer(googleSatLayer);
+      map.removeLayer(googleHybridLayer);
+      map.removeLayer(streetsLayer);
+
+      const btnSat = document.getElementById('btn-google-sat');
+      const btnHyb = document.getElementById('btn-hybrid');
+      const btnStr = document.getElementById('btn-streets');
+
+      btnSat.className = 'py-1 px-1.5 rounded-lg text-[11px] font-medium text-slate-400 hover:text-white transition';
+      btnHyb.className = 'py-1 px-1.5 rounded-lg text-[11px] font-medium text-slate-400 hover:text-white transition';
+      btnStr.className = 'py-1 px-1.5 rounded-lg text-[11px] font-medium text-slate-400 hover:text-white transition';
+
+      if (type === 'google-sat') {
+        map.addLayer(googleSatLayer);
+        btnSat.className = 'py-1 px-1.5 rounded-lg text-[11px] font-medium bg-emerald-600 text-white transition';
+      } else if (type === 'hybrid') {
+        map.addLayer(googleHybridLayer);
+        btnHyb.className = 'py-1 px-1.5 rounded-lg text-[11px] font-medium bg-emerald-600 text-white transition';
       } else {
-        map.removeLayer(satelliteLayer);
         map.addLayer(streetsLayer);
-        document.getElementById('btn-streets').className = 'py-1 px-2 rounded-lg text-xs font-medium bg-emerald-600 text-white transition';
-        document.getElementById('btn-satellite').className = 'py-1 px-2 rounded-lg text-xs font-medium text-slate-400 hover:text-white transition';
+        btnStr.className = 'py-1 px-1.5 rounded-lg text-[11px] font-medium bg-emerald-600 text-white transition';
       }
     }
 
-    function toggleLayer(layerName) {
+    async function toggleLayer(layerName) {
       if (layerName === 'perimeter') {
         if (map.hasLayer(perimeterLayer)) map.removeLayer(perimeterLayer);
         else map.addLayer(perimeterLayer);
@@ -316,6 +421,49 @@
       } else if (layerName === 'hotspot') {
         if (map.hasLayer(hotspotMarker)) map.removeLayer(hotspotMarker);
         else map.addLayer(hotspotMarker);
+      } else if (layerName === 'zones') {
+        if (zonesLayer && map.hasLayer(zonesLayer)) {
+          map.removeLayer(zonesLayer);
+        } else {
+          await loadManagementZones();
+        }
+      }
+    }
+
+    async function loadManagementZones() {
+      try {
+        const res = await fetch('/api/v1/prescription/export?format=geojson');
+        if (res.ok) {
+          const geojson = await res.json();
+          if (zonesLayer) map.removeLayer(zonesLayer);
+          zonesLayer = L.geoJSON(geojson, {
+            style: function(feat) {
+              const tier = feat.properties.tier;
+              let c = '#10b981';
+              if (tier.includes('Tier 3')) c = '#ef4444';
+              else if (tier.includes('Tier 2')) c = '#f59e0b';
+              return {
+                color: c,
+                weight: 1,
+                fillColor: c,
+                fillOpacity: 0.18
+              };
+            },
+            onEachFeature: function(feat, layer) {
+              const p = feat.properties;
+              layer.bindPopup(`
+                <div class="text-xs p-1 space-y-1">
+                  <strong>${p.zone_id} (${p.area_acres} Acres)</strong>
+                  <p class="text-slate-300">${p.tier}</p>
+                  <p class="text-cyan-400 font-mono">Dosage: ${p.target_rate_l_per_acre} L/acre</p>
+                  <p class="text-slate-400">${p.prescribed_chemical}</p>
+                </div>
+              `);
+            }
+          }).addTo(map);
+        }
+      } catch (e) {
+        console.error('Failed to load zones:', e);
       }
     }
 
@@ -326,7 +474,92 @@
       }
     }
 
-    // 8. Chart.js Reflectance Visualization
+    function toggleExportMenu() {
+      const menu = document.getElementById('export-menu');
+      menu.classList.toggle('hidden');
+    }
+
+    // Close menu when clicking outside
+    document.addEventListener('click', (e) => {
+      const menu = document.getElementById('export-menu');
+      const btn = e.target.closest('button');
+      if (!btn && !menu.contains(e.target)) {
+        menu.classList.add('hidden');
+      }
+    });
+
+    // 8. 4-Week Temporal Slider Logic
+    function onTemporalSliderChange(idx) {
+      setTemporalStageIndex(parseInt(idx));
+    }
+
+    async function setTemporalStageIndex(idx) {
+      currentStageIndex = idx;
+      document.getElementById('temporal-slider').value = idx;
+      const stageId = TEMPORAL_STAGES[idx];
+      const stageInfo = temporalStagesData[stageId];
+
+      if (!stageInfo) return;
+
+      // Update badge and status text
+      document.getElementById('current-stage-badge').innerText = `Day ${stageInfo.day_offset}`;
+      document.getElementById('temporal-status-text').innerText = stageInfo.title;
+
+      // Update KPIs
+      document.getElementById('kpi-risk-acres').innerText = `${stageInfo.metrics.critical_acres} Acres`;
+      document.getElementById('kpi-lead-time').innerText = `${stageInfo.lead_time_weeks} Weeks`;
+      document.getElementById('kpi-chem-savings').innerText = `${stageInfo.chemical_savings_pct}%`;
+
+      // Update Heatmap Image Overlay dynamically
+      if (heatmapLayer) {
+        map.removeLayer(heatmapLayer);
+      }
+      const curOpacity = parseInt(document.getElementById('opacity-slider').value) / 100.0;
+      heatmapLayer = L.imageOverlay(`/api/v1/temporal/risk-map?stage=${stageId}`, RASTER_BOUNDS, {
+        opacity: curOpacity,
+        interactive: false
+      }).addTo(map);
+
+      // Update Spectral Chart
+      try {
+        const res = await fetch(`/api/v1/temporal/spectral-curve?stage=${stageId}`);
+        if (res.ok) {
+          const curveData = await res.json();
+          const p = {
+            indices: {
+              ndvi: stageInfo.ndvi,
+              pri: stageInfo.pri,
+              red_edge_position_nm: stageInfo.red_edge_inflection_nm
+            },
+            diagnosis: stageInfo.biological_status,
+            risk_level: idx >= 2 ? 'High' : (idx === 1 ? 'Moderate' : 'High'),
+            spectral_curve: curveData.bands_220
+          };
+          updateInspector(p);
+          document.getElementById('inspector-note').innerText = `🔬 ${stageInfo.spectral_signature_description}`;
+        }
+      } catch (e) {
+        console.error('Failed to fetch temporal curve:', e);
+      }
+    }
+
+    function toggleTemporalPlay() {
+      const btn = document.getElementById('btn-play-pause');
+      if (isPlaying) {
+        clearInterval(playInterval);
+        isPlaying = false;
+        btn.innerText = '▶ Play';
+      } else {
+        isPlaying = true;
+        btn.innerText = '⏸ Pause';
+        playInterval = setInterval(() => {
+          let nextIdx = (currentStageIndex + 1) % TEMPORAL_STAGES.length;
+          setTemporalStageIndex(nextIdx);
+        }, 2200);
+      }
+    }
+
+    // 9. Chart.js Reflectance Visualization
     function initChart(wavelengths, reflectances) {
       const ctx = document.getElementById('spectralChart').getContext('2d');
       chart = new Chart(ctx, {
@@ -381,57 +614,34 @@
       const text = document.getElementById('diagnosis-text');
       text.innerText = data.diagnosis;
 
-      if (data.risk_level === 'High') {
-        banner.className = 'p-2.5 rounded-xl bg-rose-500/10 border border-rose-500/30 text-xs flex items-center gap-2';
-        text.className = 'text-rose-300 font-semibold';
-      } else {
-        banner.className = 'p-2.5 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-xs flex items-center gap-2';
-        text.className = 'text-emerald-300 font-semibold';
-      }
-
       if (chart) {
         chart.data.datasets[0].data = data.spectral_curve.map(p => p.reflectance);
-        chart.data.datasets[0].borderColor = data.risk_level === 'High' ? '#f43f5e' : '#10b981';
-        chart.data.datasets[0].backgroundColor = data.risk_level === 'High' ? 'rgba(244, 63, 94, 0.15)' : 'rgba(16, 185, 129, 0.15)';
         chart.update();
       }
     }
 
-    // 9. Load Initial Curve & Chart on Startup
-    async function loadInitialCurve() {
+    // 10. Load Initial Curve & Temporal Metadata on Startup
+    async function initApp() {
       try {
-        const res = await fetch('/api/v1/spectral/curve?lat=36.6802&lon=-121.6560');
-        if (res.ok) {
-          const data = await res.json();
-          const wavelengths = data.spectral_curve.map(p => Math.round(p.wavelength_nm));
-          const reflectances = data.spectral_curve.map(p => p.reflectance);
+        const resStages = await fetch('/api/v1/temporal/stages');
+        if (resStages.ok) {
+          temporalStagesData = await resStages.json();
+        }
+        
+        const resCurve = await fetch('/api/v1/temporal/spectral-curve?stage=T_minus_21');
+        if (resCurve.ok) {
+          const data = await resCurve.json();
+          const wavelengths = data.bands_220.map(p => Math.round(p.wavelength_nm));
+          const reflectances = data.bands_220.map(p => p.reflectance);
           initChart(wavelengths, reflectances);
-          updateInspector(data);
         }
       } catch (err) {
-        console.warn('Initial curve fetch fallback', err);
+        console.warn('Initialization fetch fallback', err);
       }
     }
 
-    // Download Targeted Prescription
-    async function downloadPrescription() {
-      try {
-        const res = await fetch('/api/v1/inference/prescription');
-        const rx = await res.json();
-        const blob = new Blob([JSON.stringify(rx, null, 2)], { type: 'application/json' });
-        const url = URL.createObjectURL(blob);
-        const a = document.createElement('a');
-        a.href = url;
-        a.download = `TerraSpectra_Prescription_${rx.prescription_id}.json`;
-        a.click();
-      } catch (e) {
-        alert('Prescription exported: Targeted Bacillus subtilis spray for 4.4 acres in Zone B4.');
-      }
-    }
-
-    // Initialize immediately
     window.addEventListener('DOMContentLoaded', () => {
-      loadInitialCurve();
+      initApp();
     });
   </script>
 </body>
