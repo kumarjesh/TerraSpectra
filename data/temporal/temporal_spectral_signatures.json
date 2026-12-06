@@ -1,0 +1,3530 @@
+{
+  "T_minus_21": [
+    {
+      "wavelength_nm": 400.0,
+      "reflectance": 0.05
+    },
+    {
+      "wavelength_nm": 409.6,
+      "reflectance": 0.0519
+    },
+    {
+      "wavelength_nm": 419.2,
+      "reflectance": 0.0538
+    },
+    {
+      "wavelength_nm": 428.8,
+      "reflectance": 0.0558
+    },
+    {
+      "wavelength_nm": 438.4,
+      "reflectance": 0.0577
+    },
+    {
+      "wavelength_nm": 447.9,
+      "reflectance": 0.0596
+    },
+    {
+      "wavelength_nm": 457.5,
+      "reflectance": 0.0615
+    },
+    {
+      "wavelength_nm": 467.1,
+      "reflectance": 0.0634
+    },
+    {
+      "wavelength_nm": 476.7,
+      "reflectance": 0.0653
+    },
+    {
+      "wavelength_nm": 486.3,
+      "reflectance": 0.0673
+    },
+    {
+      "wavelength_nm": 495.9,
+      "reflectance": 0.0692
+    },
+    {
+      "wavelength_nm": 505.5,
+      "reflectance": 0.0803
+    },
+    {
+      "wavelength_nm": 515.1,
+      "reflectance": 0.0974
+    },
+    {
+      "wavelength_nm": 524.7,
+      "reflectance": 0.112
+    },
+    {
+      "wavelength_nm": 534.2,
+      "reflectance": 0.1228
+    },
+    {
+      "wavelength_nm": 543.8,
+      "reflectance": 0.1289
+    },
+    {
+      "wavelength_nm": 553.4,
+      "reflectance": 0.1297
+    },
+    {
+      "wavelength_nm": 563.0,
+      "reflectance": 0.1251
+    },
+    {
+      "wavelength_nm": 572.6,
+      "reflectance": 0.1155
+    },
+    {
+      "wavelength_nm": 582.2,
+      "reflectance": 0.1018
+    },
+    {
+      "wavelength_nm": 591.8,
+      "reflectance": 0.0853
+    },
+    {
+      "wavelength_nm": 601.4,
+      "reflectance": 0.0697
+    },
+    {
+      "wavelength_nm": 611.0,
+      "reflectance": 0.0673
+    },
+    {
+      "wavelength_nm": 620.5,
+      "reflectance": 0.0649
+    },
+    {
+      "wavelength_nm": 630.1,
+      "reflectance": 0.0625
+    },
+    {
+      "wavelength_nm": 639.7,
+      "reflectance": 0.0601
+    },
+    {
+      "wavelength_nm": 649.3,
+      "reflectance": 0.0577
+    },
+    {
+      "wavelength_nm": 658.9,
+      "reflectance": 0.0553
+    },
+    {
+      "wavelength_nm": 668.5,
+      "reflectance": 0.0529
+    },
+    {
+      "wavelength_nm": 678.1,
+      "reflectance": 0.0505
+    },
+    {
+      "wavelength_nm": 687.7,
+      "reflectance": 0.1768
+    },
+    {
+      "wavelength_nm": 697.3,
+      "reflectance": 0.2276
+    },
+    {
+      "wavelength_nm": 706.8,
+      "reflectance": 0.2852
+    },
+    {
+      "wavelength_nm": 716.4,
+      "reflectance": 0.3421
+    },
+    {
+      "wavelength_nm": 726.0,
+      "reflectance": 0.3912
+    },
+    {
+      "wavelength_nm": 735.6,
+      "reflectance": 0.4288
+    },
+    {
+      "wavelength_nm": 745.2,
+      "reflectance": 0.4552
+    },
+    {
+      "wavelength_nm": 754.8,
+      "reflectance": 0.4726
+    },
+    {
+      "wavelength_nm": 764.4,
+      "reflectance": 0.4835
+    },
+    {
+      "wavelength_nm": 774.0,
+      "reflectance": 0.4901
+    },
+    {
+      "wavelength_nm": 783.6,
+      "reflectance": 0.5005
+    },
+    {
+      "wavelength_nm": 793.2,
+      "reflectance": 0.502
+    },
+    {
+      "wavelength_nm": 802.7,
+      "reflectance": 0.5034
+    },
+    {
+      "wavelength_nm": 812.3,
+      "reflectance": 0.5048
+    },
+    {
+      "wavelength_nm": 821.9,
+      "reflectance": 0.5062
+    },
+    {
+      "wavelength_nm": 831.5,
+      "reflectance": 0.5076
+    },
+    {
+      "wavelength_nm": 841.1,
+      "reflectance": 0.509
+    },
+    {
+      "wavelength_nm": 850.7,
+      "reflectance": 0.5104
+    },
+    {
+      "wavelength_nm": 860.3,
+      "reflectance": 0.5117
+    },
+    {
+      "wavelength_nm": 869.9,
+      "reflectance": 0.513
+    },
+    {
+      "wavelength_nm": 879.5,
+      "reflectance": 0.5143
+    },
+    {
+      "wavelength_nm": 889.0,
+      "reflectance": 0.5156
+    },
+    {
+      "wavelength_nm": 898.6,
+      "reflectance": 0.5168
+    },
+    {
+      "wavelength_nm": 908.2,
+      "reflectance": 0.5179
+    },
+    {
+      "wavelength_nm": 917.8,
+      "reflectance": 0.5191
+    },
+    {
+      "wavelength_nm": 927.4,
+      "reflectance": 0.5202
+    },
+    {
+      "wavelength_nm": 937.0,
+      "reflectance": 0.5212
+    },
+    {
+      "wavelength_nm": 946.6,
+      "reflectance": 0.5222
+    },
+    {
+      "wavelength_nm": 956.2,
+      "reflectance": 0.5231
+    },
+    {
+      "wavelength_nm": 965.8,
+      "reflectance": 0.524
+    },
+    {
+      "wavelength_nm": 975.3,
+      "reflectance": 0.5249
+    },
+    {
+      "wavelength_nm": 984.9,
+      "reflectance": 0.5256
+    },
+    {
+      "wavelength_nm": 994.5,
+      "reflectance": 0.5264
+    },
+    {
+      "wavelength_nm": 1004.1,
+      "reflectance": 0.527
+    },
+    {
+      "wavelength_nm": 1013.7,
+      "reflectance": 0.5276
+    },
+    {
+      "wavelength_nm": 1023.3,
+      "reflectance": 0.5281
+    },
+    {
+      "wavelength_nm": 1032.9,
+      "reflectance": 0.5286
+    },
+    {
+      "wavelength_nm": 1042.5,
+      "reflectance": 0.529
+    },
+    {
+      "wavelength_nm": 1052.1,
+      "reflectance": 0.5293
+    },
+    {
+      "wavelength_nm": 1061.6,
+      "reflectance": 0.5296
+    },
+    {
+      "wavelength_nm": 1071.2,
+      "reflectance": 0.5298
+    },
+    {
+      "wavelength_nm": 1080.8,
+      "reflectance": 0.5299
+    },
+    {
+      "wavelength_nm": 1090.4,
+      "reflectance": 0.53
+    },
+    {
+      "wavelength_nm": 1100.0,
+      "reflectance": 0.53
+    },
+    {
+      "wavelength_nm": 1109.6,
+      "reflectance": 0.5299
+    },
+    {
+      "wavelength_nm": 1119.2,
+      "reflectance": 0.5298
+    },
+    {
+      "wavelength_nm": 1128.8,
+      "reflectance": 0.5296
+    },
+    {
+      "wavelength_nm": 1138.4,
+      "reflectance": 0.5293
+    },
+    {
+      "wavelength_nm": 1147.9,
+      "reflectance": 0.5289
+    },
+    {
+      "wavelength_nm": 1157.5,
+      "reflectance": 0.5285
+    },
+    {
+      "wavelength_nm": 1167.1,
+      "reflectance": 0.528
+    },
+    {
+      "wavelength_nm": 1176.7,
+      "reflectance": 0.5275
+    },
+    {
+      "wavelength_nm": 1186.3,
+      "reflectance": 0.5269
+    },
+    {
+      "wavelength_nm": 1195.9,
+      "reflectance": 0.5262
+    },
+    {
+      "wavelength_nm": 1205.5,
+      "reflectance": 0.5255
+    },
+    {
+      "wavelength_nm": 1215.1,
+      "reflectance": 0.5247
+    },
+    {
+      "wavelength_nm": 1224.7,
+      "reflectance": 0.5238
+    },
+    {
+      "wavelength_nm": 1234.2,
+      "reflectance": 0.5229
+    },
+    {
+      "wavelength_nm": 1243.8,
+      "reflectance": 0.522
+    },
+    {
+      "wavelength_nm": 1253.4,
+      "reflectance": 0.521
+    },
+    {
+      "wavelength_nm": 1263.0,
+      "reflectance": 0.5199
+    },
+    {
+      "wavelength_nm": 1272.6,
+      "reflectance": 0.5188
+    },
+    {
+      "wavelength_nm": 1282.2,
+      "reflectance": 0.5177
+    },
+    {
+      "wavelength_nm": 1291.8,
+      "reflectance": 0.5165
+    },
+    {
+      "wavelength_nm": 1301.4,
+      "reflectance": 0.4921
+    },
+    {
+      "wavelength_nm": 1311.0,
+      "reflectance": 0.4878
+    },
+    {
+      "wavelength_nm": 1320.5,
+      "reflectance": 0.4818
+    },
+    {
+      "wavelength_nm": 1330.1,
+      "reflectance": 0.4735
+    },
+    {
+      "wavelength_nm": 1339.7,
+      "reflectance": 0.4626
+    },
+    {
+      "wavelength_nm": 1349.3,
+      "reflectance": 0.4487
+    },
+    {
+      "wavelength_nm": 1358.9,
+      "reflectance": 0.4316
+    },
+    {
+      "wavelength_nm": 1368.5,
+      "reflectance": 0.4115
+    },
+    {
+      "wavelength_nm": 1378.1,
+      "reflectance": 0.3886
+    },
+    {
+      "wavelength_nm": 1387.7,
+      "reflectance": 0.3638
+    },
+    {
+      "wavelength_nm": 1397.3,
+      "reflectance": 0.3381
+    },
+    {
+      "wavelength_nm": 1406.8,
+      "reflectance": 0.3131
+    },
+    {
+      "wavelength_nm": 1416.4,
+      "reflectance": 0.2903
+    },
+    {
+      "wavelength_nm": 1426.0,
+      "reflectance": 0.2715
+    },
+    {
+      "wavelength_nm": 1435.6,
+      "reflectance": 0.258
+    },
+    {
+      "wavelength_nm": 1445.2,
+      "reflectance": 0.2509
+    },
+    {
+      "wavelength_nm": 1454.8,
+      "reflectance": 0.2509
+    },
+    {
+      "wavelength_nm": 1464.4,
+      "reflectance": 0.258
+    },
+    {
+      "wavelength_nm": 1474.0,
+      "reflectance": 0.2715
+    },
+    {
+      "wavelength_nm": 1483.6,
+      "reflectance": 0.2903
+    },
+    {
+      "wavelength_nm": 1493.2,
+      "reflectance": 0.3131
+    },
+    {
+      "wavelength_nm": 1502.7,
+      "reflectance": 0.3509
+    },
+    {
+      "wavelength_nm": 1512.3,
+      "reflectance": 0.3541
+    },
+    {
+      "wavelength_nm": 1521.9,
+      "reflectance": 0.3573
+    },
+    {
+      "wavelength_nm": 1531.5,
+      "reflectance": 0.3604
+    },
+    {
+      "wavelength_nm": 1541.1,
+      "reflectance": 0.3635
+    },
+    {
+      "wavelength_nm": 1550.7,
+      "reflectance": 0.3666
+    },
+    {
+      "wavelength_nm": 1560.3,
+      "reflectance": 0.3696
+    },
+    {
+      "wavelength_nm": 1569.9,
+      "reflectance": 0.3725
+    },
+    {
+      "wavelength_nm": 1579.5,
+      "reflectance": 0.3753
+    },
+    {
+      "wavelength_nm": 1589.0,
+      "reflectance": 0.378
+    },
+    {
+      "wavelength_nm": 1598.6,
+      "reflectance": 0.3806
+    },
+    {
+      "wavelength_nm": 1608.2,
+      "reflectance": 0.383
+    },
+    {
+      "wavelength_nm": 1617.8,
+      "reflectance": 0.3854
+    },
+    {
+      "wavelength_nm": 1627.4,
+      "reflectance": 0.3875
+    },
+    {
+      "wavelength_nm": 1637.0,
+      "reflectance": 0.3896
+    },
+    {
+      "wavelength_nm": 1646.6,
+      "reflectance": 0.3914
+    },
+    {
+      "wavelength_nm": 1656.2,
+      "reflectance": 0.3931
+    },
+    {
+      "wavelength_nm": 1665.8,
+      "reflectance": 0.3947
+    },
+    {
+      "wavelength_nm": 1675.3,
+      "reflectance": 0.396
+    },
+    {
+      "wavelength_nm": 1684.9,
+      "reflectance": 0.3972
+    },
+    {
+      "wavelength_nm": 1694.5,
+      "reflectance": 0.3981
+    },
+    {
+      "wavelength_nm": 1704.1,
+      "reflectance": 0.3989
+    },
+    {
+      "wavelength_nm": 1713.7,
+      "reflectance": 0.3995
+    },
+    {
+      "wavelength_nm": 1723.3,
+      "reflectance": 0.3998
+    },
+    {
+      "wavelength_nm": 1732.9,
+      "reflectance": 0.4
+    },
+    {
+      "wavelength_nm": 1742.5,
+      "reflectance": 0.3999
+    },
+    {
+      "wavelength_nm": 1752.1,
+      "reflectance": 0.3997
+    },
+    {
+      "wavelength_nm": 1761.6,
+      "reflectance": 0.3992
+    },
+    {
+      "wavelength_nm": 1771.2,
+      "reflectance": 0.3986
+    },
+    {
+      "wavelength_nm": 1780.8,
+      "reflectance": 0.3977
+    },
+    {
+      "wavelength_nm": 1790.4,
+      "reflectance": 0.3967
+    },
+    {
+      "wavelength_nm": 1800.0,
+      "reflectance": 0.3251
+    },
+    {
+      "wavelength_nm": 1809.6,
+      "reflectance": 0.3157
+    },
+    {
+      "wavelength_nm": 1819.2,
+      "reflectance": 0.3038
+    },
+    {
+      "wavelength_nm": 1828.8,
+      "reflectance": 0.2892
+    },
+    {
+      "wavelength_nm": 1838.4,
+      "reflectance": 0.2718
+    },
+    {
+      "wavelength_nm": 1847.9,
+      "reflectance": 0.2516
+    },
+    {
+      "wavelength_nm": 1857.5,
+      "reflectance": 0.2291
+    },
+    {
+      "wavelength_nm": 1867.1,
+      "reflectance": 0.2047
+    },
+    {
+      "wavelength_nm": 1876.7,
+      "reflectance": 0.1792
+    },
+    {
+      "wavelength_nm": 1886.3,
+      "reflectance": 0.1539
+    },
+    {
+      "wavelength_nm": 1895.9,
+      "reflectance": 0.1298
+    },
+    {
+      "wavelength_nm": 1905.5,
+      "reflectance": 0.1083
+    },
+    {
+      "wavelength_nm": 1915.1,
+      "reflectance": 0.0907
+    },
+    {
+      "wavelength_nm": 1924.7,
+      "reflectance": 0.078
+    },
+    {
+      "wavelength_nm": 1934.2,
+      "reflectance": 0.0711
+    },
+    {
+      "wavelength_nm": 1943.8,
+      "reflectance": 0.0705
+    },
+    {
+      "wavelength_nm": 1953.4,
+      "reflectance": 0.0762
+    },
+    {
+      "wavelength_nm": 1963.0,
+      "reflectance": 0.0877
+    },
+    {
+      "wavelength_nm": 1972.6,
+      "reflectance": 0.1044
+    },
+    {
+      "wavelength_nm": 1982.2,
+      "reflectance": 0.1252
+    },
+    {
+      "wavelength_nm": 1991.8,
+      "reflectance": 0.1489
+    },
+    {
+      "wavelength_nm": 2001.4,
+      "reflectance": 0.1741
+    },
+    {
+      "wavelength_nm": 2011.0,
+      "reflectance": 0.1996
+    },
+    {
+      "wavelength_nm": 2020.5,
+      "reflectance": 0.2243
+    },
+    {
+      "wavelength_nm": 2030.1,
+      "reflectance": 0.2473
+    },
+    {
+      "wavelength_nm": 2039.7,
+      "reflectance": 0.268
+    },
+    {
+      "wavelength_nm": 2049.3,
+      "reflectance": 0.286
+    },
+    {
+      "wavelength_nm": 2058.9,
+      "reflectance": 0.3011
+    },
+    {
+      "wavelength_nm": 2068.5,
+      "reflectance": 0.3135
+    },
+    {
+      "wavelength_nm": 2078.1,
+      "reflectance": 0.3234
+    },
+    {
+      "wavelength_nm": 2087.7,
+      "reflectance": 0.331
+    },
+    {
+      "wavelength_nm": 2097.3,
+      "reflectance": 0.3368
+    },
+    {
+      "wavelength_nm": 2106.8,
+      "reflectance": 0.179
+    },
+    {
+      "wavelength_nm": 2116.4,
+      "reflectance": 0.1775
+    },
+    {
+      "wavelength_nm": 2126.0,
+      "reflectance": 0.1761
+    },
+    {
+      "wavelength_nm": 2135.6,
+      "reflectance": 0.1747
+    },
+    {
+      "wavelength_nm": 2145.2,
+      "reflectance": 0.1732
+    },
+    {
+      "wavelength_nm": 2154.8,
+      "reflectance": 0.1718
+    },
+    {
+      "wavelength_nm": 2164.4,
+      "reflectance": 0.1703
+    },
+    {
+      "wavelength_nm": 2174.0,
+      "reflectance": 0.1689
+    },
+    {
+      "wavelength_nm": 2183.6,
+      "reflectance": 0.1675
+    },
+    {
+      "wavelength_nm": 2193.2,
+      "reflectance": 0.166
+    },
+    {
+      "wavelength_nm": 2202.7,
+      "reflectance": 0.1646
+    },
+    {
+      "wavelength_nm": 2212.3,
+      "reflectance": 0.1632
+    },
+    {
+      "wavelength_nm": 2221.9,
+      "reflectance": 0.1617
+    },
+    {
+      "wavelength_nm": 2231.5,
+      "reflectance": 0.1603
+    },
+    {
+      "wavelength_nm": 2241.1,
+      "reflectance": 0.1588
+    },
+    {
+      "wavelength_nm": 2250.7,
+      "reflectance": 0.1574
+    },
+    {
+      "wavelength_nm": 2260.3,
+      "reflectance": 0.156
+    },
+    {
+      "wavelength_nm": 2269.9,
+      "reflectance": 0.1545
+    },
+    {
+      "wavelength_nm": 2279.5,
+      "reflectance": 0.1531
+    },
+    {
+      "wavelength_nm": 2289.0,
+      "reflectance": 0.1516
+    },
+    {
+      "wavelength_nm": 2298.6,
+      "reflectance": 0.1502
+    },
+    {
+      "wavelength_nm": 2308.2,
+      "reflectance": 0.1488
+    },
+    {
+      "wavelength_nm": 2317.8,
+      "reflectance": 0.1473
+    },
+    {
+      "wavelength_nm": 2327.4,
+      "reflectance": 0.1459
+    },
+    {
+      "wavelength_nm": 2337.0,
+      "reflectance": 0.1445
+    },
+    {
+      "wavelength_nm": 2346.6,
+      "reflectance": 0.143
+    },
+    {
+      "wavelength_nm": 2356.2,
+      "reflectance": 0.1416
+    },
+    {
+      "wavelength_nm": 2365.8,
+      "reflectance": 0.1401
+    },
+    {
+      "wavelength_nm": 2375.3,
+      "reflectance": 0.1387
+    },
+    {
+      "wavelength_nm": 2384.9,
+      "reflectance": 0.1373
+    },
+    {
+      "wavelength_nm": 2394.5,
+      "reflectance": 0.1358
+    },
+    {
+      "wavelength_nm": 2404.1,
+      "reflectance": 0.1344
+    },
+    {
+      "wavelength_nm": 2413.7,
+      "reflectance": 0.1329
+    },
+    {
+      "wavelength_nm": 2423.3,
+      "reflectance": 0.1315
+    },
+    {
+      "wavelength_nm": 2432.9,
+      "reflectance": 0.1301
+    },
+    {
+      "wavelength_nm": 2442.5,
+      "reflectance": 0.1286
+    },
+    {
+      "wavelength_nm": 2452.1,
+      "reflectance": 0.1272
+    },
+    {
+      "wavelength_nm": 2461.6,
+      "reflectance": 0.1258
+    },
+    {
+      "wavelength_nm": 2471.2,
+      "reflectance": 0.1243
+    },
+    {
+      "wavelength_nm": 2480.8,
+      "reflectance": 0.1229
+    },
+    {
+      "wavelength_nm": 2490.4,
+      "reflectance": 0.1214
+    },
+    {
+      "wavelength_nm": 2500.0,
+      "reflectance": 0.12
+    }
+  ],
+  "T_minus_14": [
+    {
+      "wavelength_nm": 400.0,
+      "reflectance": 0.05
+    },
+    {
+      "wavelength_nm": 409.6,
+      "reflectance": 0.0519
+    },
+    {
+      "wavelength_nm": 419.2,
+      "reflectance": 0.0538
+    },
+    {
+      "wavelength_nm": 428.8,
+      "reflectance": 0.0558
+    },
+    {
+      "wavelength_nm": 438.4,
+      "reflectance": 0.0577
+    },
+    {
+      "wavelength_nm": 447.9,
+      "reflectance": 0.0596
+    },
+    {
+      "wavelength_nm": 457.5,
+      "reflectance": 0.0615
+    },
+    {
+      "wavelength_nm": 467.1,
+      "reflectance": 0.0634
+    },
+    {
+      "wavelength_nm": 476.7,
+      "reflectance": 0.0653
+    },
+    {
+      "wavelength_nm": 486.3,
+      "reflectance": 0.0673
+    },
+    {
+      "wavelength_nm": 495.9,
+      "reflectance": 0.0692
+    },
+    {
+      "wavelength_nm": 505.5,
+      "reflectance": 0.0803
+    },
+    {
+      "wavelength_nm": 515.1,
+      "reflectance": 0.0974
+    },
+    {
+      "wavelength_nm": 524.7,
+      "reflectance": 0.112
+    },
+    {
+      "wavelength_nm": 534.2,
+      "reflectance": 0.1228
+    },
+    {
+      "wavelength_nm": 543.8,
+      "reflectance": 0.1289
+    },
+    {
+      "wavelength_nm": 553.4,
+      "reflectance": 0.1297
+    },
+    {
+      "wavelength_nm": 563.0,
+      "reflectance": 0.1251
+    },
+    {
+      "wavelength_nm": 572.6,
+      "reflectance": 0.1155
+    },
+    {
+      "wavelength_nm": 582.2,
+      "reflectance": 0.1018
+    },
+    {
+      "wavelength_nm": 591.8,
+      "reflectance": 0.0853
+    },
+    {
+      "wavelength_nm": 601.4,
+      "reflectance": 0.0697
+    },
+    {
+      "wavelength_nm": 611.0,
+      "reflectance": 0.0673
+    },
+    {
+      "wavelength_nm": 620.5,
+      "reflectance": 0.0649
+    },
+    {
+      "wavelength_nm": 630.1,
+      "reflectance": 0.0625
+    },
+    {
+      "wavelength_nm": 639.7,
+      "reflectance": 0.0601
+    },
+    {
+      "wavelength_nm": 649.3,
+      "reflectance": 0.0577
+    },
+    {
+      "wavelength_nm": 658.9,
+      "reflectance": 0.0553
+    },
+    {
+      "wavelength_nm": 668.5,
+      "reflectance": 0.0529
+    },
+    {
+      "wavelength_nm": 678.1,
+      "reflectance": 0.0505
+    },
+    {
+      "wavelength_nm": 687.7,
+      "reflectance": 0.212
+    },
+    {
+      "wavelength_nm": 697.3,
+      "reflectance": 0.2565
+    },
+    {
+      "wavelength_nm": 706.8,
+      "reflectance": 0.3014
+    },
+    {
+      "wavelength_nm": 716.4,
+      "reflectance": 0.3419
+    },
+    {
+      "wavelength_nm": 726.0,
+      "reflectance": 0.3749
+    },
+    {
+      "wavelength_nm": 735.6,
+      "reflectance": 0.3997
+    },
+    {
+      "wavelength_nm": 745.2,
+      "reflectance": 0.4172
+    },
+    {
+      "wavelength_nm": 754.8,
+      "reflectance": 0.429
+    },
+    {
+      "wavelength_nm": 764.4,
+      "reflectance": 0.4367
+    },
+    {
+      "wavelength_nm": 774.0,
+      "reflectance": 0.4417
+    },
+    {
+      "wavelength_nm": 783.6,
+      "reflectance": 0.4104
+    },
+    {
+      "wavelength_nm": 793.2,
+      "reflectance": 0.4116
+    },
+    {
+      "wavelength_nm": 802.7,
+      "reflectance": 0.4128
+    },
+    {
+      "wavelength_nm": 812.3,
+      "reflectance": 0.414
+    },
+    {
+      "wavelength_nm": 821.9,
+      "reflectance": 0.4151
+    },
+    {
+      "wavelength_nm": 831.5,
+      "reflectance": 0.4163
+    },
+    {
+      "wavelength_nm": 841.1,
+      "reflectance": 0.4174
+    },
+    {
+      "wavelength_nm": 850.7,
+      "reflectance": 0.4185
+    },
+    {
+      "wavelength_nm": 860.3,
+      "reflectance": 0.4196
+    },
+    {
+      "wavelength_nm": 869.9,
+      "reflectance": 0.4207
+    },
+    {
+      "wavelength_nm": 879.5,
+      "reflectance": 0.4217
+    },
+    {
+      "wavelength_nm": 889.0,
+      "reflectance": 0.4228
+    },
+    {
+      "wavelength_nm": 898.6,
+      "reflectance": 0.4238
+    },
+    {
+      "wavelength_nm": 908.2,
+      "reflectance": 0.4247
+    },
+    {
+      "wavelength_nm": 917.8,
+      "reflectance": 0.4256
+    },
+    {
+      "wavelength_nm": 927.4,
+      "reflectance": 0.4265
+    },
+    {
+      "wavelength_nm": 937.0,
+      "reflectance": 0.4274
+    },
+    {
+      "wavelength_nm": 946.6,
+      "reflectance": 0.4282
+    },
+    {
+      "wavelength_nm": 956.2,
+      "reflectance": 0.429
+    },
+    {
+      "wavelength_nm": 965.8,
+      "reflectance": 0.4297
+    },
+    {
+      "wavelength_nm": 975.3,
+      "reflectance": 0.4304
+    },
+    {
+      "wavelength_nm": 984.9,
+      "reflectance": 0.431
+    },
+    {
+      "wavelength_nm": 994.5,
+      "reflectance": 0.4316
+    },
+    {
+      "wavelength_nm": 1004.1,
+      "reflectance": 0.4321
+    },
+    {
+      "wavelength_nm": 1013.7,
+      "reflectance": 0.4326
+    },
+    {
+      "wavelength_nm": 1023.3,
+      "reflectance": 0.4331
+    },
+    {
+      "wavelength_nm": 1032.9,
+      "reflectance": 0.4335
+    },
+    {
+      "wavelength_nm": 1042.5,
+      "reflectance": 0.4338
+    },
+    {
+      "wavelength_nm": 1052.1,
+      "reflectance": 0.4341
+    },
+    {
+      "wavelength_nm": 1061.6,
+      "reflectance": 0.4343
+    },
+    {
+      "wavelength_nm": 1071.2,
+      "reflectance": 0.4344
+    },
+    {
+      "wavelength_nm": 1080.8,
+      "reflectance": 0.4345
+    },
+    {
+      "wavelength_nm": 1090.4,
+      "reflectance": 0.4346
+    },
+    {
+      "wavelength_nm": 1100.0,
+      "reflectance": 0.4346
+    },
+    {
+      "wavelength_nm": 1109.6,
+      "reflectance": 0.4345
+    },
+    {
+      "wavelength_nm": 1119.2,
+      "reflectance": 0.4344
+    },
+    {
+      "wavelength_nm": 1128.8,
+      "reflectance": 0.4342
+    },
+    {
+      "wavelength_nm": 1138.4,
+      "reflectance": 0.434
+    },
+    {
+      "wavelength_nm": 1147.9,
+      "reflectance": 0.4337
+    },
+    {
+      "wavelength_nm": 1157.5,
+      "reflectance": 0.4334
+    },
+    {
+      "wavelength_nm": 1167.1,
+      "reflectance": 0.433
+    },
+    {
+      "wavelength_nm": 1176.7,
+      "reflectance": 0.4325
+    },
+    {
+      "wavelength_nm": 1186.3,
+      "reflectance": 0.432
+    },
+    {
+      "wavelength_nm": 1195.9,
+      "reflectance": 0.4315
+    },
+    {
+      "wavelength_nm": 1205.5,
+      "reflectance": 0.4309
+    },
+    {
+      "wavelength_nm": 1215.1,
+      "reflectance": 0.4302
+    },
+    {
+      "wavelength_nm": 1224.7,
+      "reflectance": 0.4295
+    },
+    {
+      "wavelength_nm": 1234.2,
+      "reflectance": 0.4288
+    },
+    {
+      "wavelength_nm": 1243.8,
+      "reflectance": 0.428
+    },
+    {
+      "wavelength_nm": 1253.4,
+      "reflectance": 0.4272
+    },
+    {
+      "wavelength_nm": 1263.0,
+      "reflectance": 0.4263
+    },
+    {
+      "wavelength_nm": 1272.6,
+      "reflectance": 0.4254
+    },
+    {
+      "wavelength_nm": 1282.2,
+      "reflectance": 0.4245
+    },
+    {
+      "wavelength_nm": 1291.8,
+      "reflectance": 0.4235
+    },
+    {
+      "wavelength_nm": 1301.4,
+      "reflectance": 0.3838
+    },
+    {
+      "wavelength_nm": 1311.0,
+      "reflectance": 0.3805
+    },
+    {
+      "wavelength_nm": 1320.5,
+      "reflectance": 0.3758
+    },
+    {
+      "wavelength_nm": 1330.1,
+      "reflectance": 0.3693
+    },
+    {
+      "wavelength_nm": 1339.7,
+      "reflectance": 0.3608
+    },
+    {
+      "wavelength_nm": 1349.3,
+      "reflectance": 0.35
+    },
+    {
+      "wavelength_nm": 1358.9,
+      "reflectance": 0.3367
+    },
+    {
+      "wavelength_nm": 1368.5,
+      "reflectance": 0.3209
+    },
+    {
+      "wavelength_nm": 1378.1,
+      "reflectance": 0.3031
+    },
+    {
+      "wavelength_nm": 1387.7,
+      "reflectance": 0.2837
+    },
+    {
+      "wavelength_nm": 1397.3,
+      "reflectance": 0.2637
+    },
+    {
+      "wavelength_nm": 1406.8,
+      "reflectance": 0.2442
+    },
+    {
+      "wavelength_nm": 1416.4,
+      "reflectance": 0.2265
+    },
+    {
+      "wavelength_nm": 1426.0,
+      "reflectance": 0.2117
+    },
+    {
+      "wavelength_nm": 1435.6,
+      "reflectance": 0.2012
+    },
+    {
+      "wavelength_nm": 1445.2,
+      "reflectance": 0.1957
+    },
+    {
+      "wavelength_nm": 1454.8,
+      "reflectance": 0.1957
+    },
+    {
+      "wavelength_nm": 1464.4,
+      "reflectance": 0.2012
+    },
+    {
+      "wavelength_nm": 1474.0,
+      "reflectance": 0.2117
+    },
+    {
+      "wavelength_nm": 1483.6,
+      "reflectance": 0.2265
+    },
+    {
+      "wavelength_nm": 1493.2,
+      "reflectance": 0.2442
+    },
+    {
+      "wavelength_nm": 1502.7,
+      "reflectance": 0.2737
+    },
+    {
+      "wavelength_nm": 1512.3,
+      "reflectance": 0.2762
+    },
+    {
+      "wavelength_nm": 1521.9,
+      "reflectance": 0.2787
+    },
+    {
+      "wavelength_nm": 1531.5,
+      "reflectance": 0.2811
+    },
+    {
+      "wavelength_nm": 1541.1,
+      "reflectance": 0.2836
+    },
+    {
+      "wavelength_nm": 1550.7,
+      "reflectance": 0.2859
+    },
+    {
+      "wavelength_nm": 1560.3,
+      "reflectance": 0.2883
+    },
+    {
+      "wavelength_nm": 1569.9,
+      "reflectance": 0.2905
+    },
+    {
+      "wavelength_nm": 1579.5,
+      "reflectance": 0.2927
+    },
+    {
+      "wavelength_nm": 1589.0,
+      "reflectance": 0.2948
+    },
+    {
+      "wavelength_nm": 1598.6,
+      "reflectance": 0.2968
+    },
+    {
+      "wavelength_nm": 1608.2,
+      "reflectance": 0.2988
+    },
+    {
+      "wavelength_nm": 1617.8,
+      "reflectance": 0.3006
+    },
+    {
+      "wavelength_nm": 1627.4,
+      "reflectance": 0.3023
+    },
+    {
+      "wavelength_nm": 1637.0,
+      "reflectance": 0.3039
+    },
+    {
+      "wavelength_nm": 1646.6,
+      "reflectance": 0.3053
+    },
+    {
+      "wavelength_nm": 1656.2,
+      "reflectance": 0.3067
+    },
+    {
+      "wavelength_nm": 1665.8,
+      "reflectance": 0.3078
+    },
+    {
+      "wavelength_nm": 1675.3,
+      "reflectance": 0.3089
+    },
+    {
+      "wavelength_nm": 1684.9,
+      "reflectance": 0.3098
+    },
+    {
+      "wavelength_nm": 1694.5,
+      "reflectance": 0.3105
+    },
+    {
+      "wavelength_nm": 1704.1,
+      "reflectance": 0.3111
+    },
+    {
+      "wavelength_nm": 1713.7,
+      "reflectance": 0.3116
+    },
+    {
+      "wavelength_nm": 1723.3,
+      "reflectance": 0.3119
+    },
+    {
+      "wavelength_nm": 1732.9,
+      "reflectance": 0.312
+    },
+    {
+      "wavelength_nm": 1742.5,
+      "reflectance": 0.312
+    },
+    {
+      "wavelength_nm": 1752.1,
+      "reflectance": 0.3118
+    },
+    {
+      "wavelength_nm": 1761.6,
+      "reflectance": 0.3114
+    },
+    {
+      "wavelength_nm": 1771.2,
+      "reflectance": 0.3109
+    },
+    {
+      "wavelength_nm": 1780.8,
+      "reflectance": 0.3102
+    },
+    {
+      "wavelength_nm": 1790.4,
+      "reflectance": 0.3094
+    },
+    {
+      "wavelength_nm": 1800.0,
+      "reflectance": 0.2536
+    },
+    {
+      "wavelength_nm": 1809.6,
+      "reflectance": 0.2462
+    },
+    {
+      "wavelength_nm": 1819.2,
+      "reflectance": 0.237
+    },
+    {
+      "wavelength_nm": 1828.8,
+      "reflectance": 0.2256
+    },
+    {
+      "wavelength_nm": 1838.4,
+      "reflectance": 0.212
+    },
+    {
+      "wavelength_nm": 1847.9,
+      "reflectance": 0.1963
+    },
+    {
+      "wavelength_nm": 1857.5,
+      "reflectance": 0.1787
+    },
+    {
+      "wavelength_nm": 1867.1,
+      "reflectance": 0.1596
+    },
+    {
+      "wavelength_nm": 1876.7,
+      "reflectance": 0.1398
+    },
+    {
+      "wavelength_nm": 1886.3,
+      "reflectance": 0.12
+    },
+    {
+      "wavelength_nm": 1895.9,
+      "reflectance": 0.1012
+    },
+    {
+      "wavelength_nm": 1905.5,
+      "reflectance": 0.0845
+    },
+    {
+      "wavelength_nm": 1915.1,
+      "reflectance": 0.0707
+    },
+    {
+      "wavelength_nm": 1924.7,
+      "reflectance": 0.0609
+    },
+    {
+      "wavelength_nm": 1934.2,
+      "reflectance": 0.0555
+    },
+    {
+      "wavelength_nm": 1943.8,
+      "reflectance": 0.055
+    },
+    {
+      "wavelength_nm": 1953.4,
+      "reflectance": 0.0594
+    },
+    {
+      "wavelength_nm": 1963.0,
+      "reflectance": 0.0684
+    },
+    {
+      "wavelength_nm": 1972.6,
+      "reflectance": 0.0815
+    },
+    {
+      "wavelength_nm": 1982.2,
+      "reflectance": 0.0977
+    },
+    {
+      "wavelength_nm": 1991.8,
+      "reflectance": 0.1161
+    },
+    {
+      "wavelength_nm": 2001.4,
+      "reflectance": 0.1358
+    },
+    {
+      "wavelength_nm": 2011.0,
+      "reflectance": 0.1557
+    },
+    {
+      "wavelength_nm": 2020.5,
+      "reflectance": 0.175
+    },
+    {
+      "wavelength_nm": 2030.1,
+      "reflectance": 0.1929
+    },
+    {
+      "wavelength_nm": 2039.7,
+      "reflectance": 0.209
+    },
+    {
+      "wavelength_nm": 2049.3,
+      "reflectance": 0.223
+    },
+    {
+      "wavelength_nm": 2058.9,
+      "reflectance": 0.2349
+    },
+    {
+      "wavelength_nm": 2068.5,
+      "reflectance": 0.2446
+    },
+    {
+      "wavelength_nm": 2078.1,
+      "reflectance": 0.2523
+    },
+    {
+      "wavelength_nm": 2087.7,
+      "reflectance": 0.2582
+    },
+    {
+      "wavelength_nm": 2097.3,
+      "reflectance": 0.2627
+    },
+    {
+      "wavelength_nm": 2106.8,
+      "reflectance": 0.179
+    },
+    {
+      "wavelength_nm": 2116.4,
+      "reflectance": 0.1775
+    },
+    {
+      "wavelength_nm": 2126.0,
+      "reflectance": 0.1761
+    },
+    {
+      "wavelength_nm": 2135.6,
+      "reflectance": 0.1747
+    },
+    {
+      "wavelength_nm": 2145.2,
+      "reflectance": 0.1732
+    },
+    {
+      "wavelength_nm": 2154.8,
+      "reflectance": 0.1718
+    },
+    {
+      "wavelength_nm": 2164.4,
+      "reflectance": 0.1703
+    },
+    {
+      "wavelength_nm": 2174.0,
+      "reflectance": 0.1689
+    },
+    {
+      "wavelength_nm": 2183.6,
+      "reflectance": 0.1675
+    },
+    {
+      "wavelength_nm": 2193.2,
+      "reflectance": 0.166
+    },
+    {
+      "wavelength_nm": 2202.7,
+      "reflectance": 0.1646
+    },
+    {
+      "wavelength_nm": 2212.3,
+      "reflectance": 0.1632
+    },
+    {
+      "wavelength_nm": 2221.9,
+      "reflectance": 0.1617
+    },
+    {
+      "wavelength_nm": 2231.5,
+      "reflectance": 0.1603
+    },
+    {
+      "wavelength_nm": 2241.1,
+      "reflectance": 0.1588
+    },
+    {
+      "wavelength_nm": 2250.7,
+      "reflectance": 0.1574
+    },
+    {
+      "wavelength_nm": 2260.3,
+      "reflectance": 0.156
+    },
+    {
+      "wavelength_nm": 2269.9,
+      "reflectance": 0.1545
+    },
+    {
+      "wavelength_nm": 2279.5,
+      "reflectance": 0.1531
+    },
+    {
+      "wavelength_nm": 2289.0,
+      "reflectance": 0.1516
+    },
+    {
+      "wavelength_nm": 2298.6,
+      "reflectance": 0.1502
+    },
+    {
+      "wavelength_nm": 2308.2,
+      "reflectance": 0.1488
+    },
+    {
+      "wavelength_nm": 2317.8,
+      "reflectance": 0.1473
+    },
+    {
+      "wavelength_nm": 2327.4,
+      "reflectance": 0.1459
+    },
+    {
+      "wavelength_nm": 2337.0,
+      "reflectance": 0.1445
+    },
+    {
+      "wavelength_nm": 2346.6,
+      "reflectance": 0.143
+    },
+    {
+      "wavelength_nm": 2356.2,
+      "reflectance": 0.1416
+    },
+    {
+      "wavelength_nm": 2365.8,
+      "reflectance": 0.1401
+    },
+    {
+      "wavelength_nm": 2375.3,
+      "reflectance": 0.1387
+    },
+    {
+      "wavelength_nm": 2384.9,
+      "reflectance": 0.1373
+    },
+    {
+      "wavelength_nm": 2394.5,
+      "reflectance": 0.1358
+    },
+    {
+      "wavelength_nm": 2404.1,
+      "reflectance": 0.1344
+    },
+    {
+      "wavelength_nm": 2413.7,
+      "reflectance": 0.1329
+    },
+    {
+      "wavelength_nm": 2423.3,
+      "reflectance": 0.1315
+    },
+    {
+      "wavelength_nm": 2432.9,
+      "reflectance": 0.1301
+    },
+    {
+      "wavelength_nm": 2442.5,
+      "reflectance": 0.1286
+    },
+    {
+      "wavelength_nm": 2452.1,
+      "reflectance": 0.1272
+    },
+    {
+      "wavelength_nm": 2461.6,
+      "reflectance": 0.1258
+    },
+    {
+      "wavelength_nm": 2471.2,
+      "reflectance": 0.1243
+    },
+    {
+      "wavelength_nm": 2480.8,
+      "reflectance": 0.1229
+    },
+    {
+      "wavelength_nm": 2490.4,
+      "reflectance": 0.1214
+    },
+    {
+      "wavelength_nm": 2500.0,
+      "reflectance": 0.12
+    }
+  ],
+  "T_minus_7": [
+    {
+      "wavelength_nm": 400.0,
+      "reflectance": 0.13
+    },
+    {
+      "wavelength_nm": 409.6,
+      "reflectance": 0.1319
+    },
+    {
+      "wavelength_nm": 419.2,
+      "reflectance": 0.1338
+    },
+    {
+      "wavelength_nm": 428.8,
+      "reflectance": 0.1358
+    },
+    {
+      "wavelength_nm": 438.4,
+      "reflectance": 0.1377
+    },
+    {
+      "wavelength_nm": 447.9,
+      "reflectance": 0.1396
+    },
+    {
+      "wavelength_nm": 457.5,
+      "reflectance": 0.1415
+    },
+    {
+      "wavelength_nm": 467.1,
+      "reflectance": 0.1434
+    },
+    {
+      "wavelength_nm": 476.7,
+      "reflectance": 0.1453
+    },
+    {
+      "wavelength_nm": 486.3,
+      "reflectance": 0.1473
+    },
+    {
+      "wavelength_nm": 495.9,
+      "reflectance": 0.1492
+    },
+    {
+      "wavelength_nm": 505.5,
+      "reflectance": 0.1603
+    },
+    {
+      "wavelength_nm": 515.1,
+      "reflectance": 0.1774
+    },
+    {
+      "wavelength_nm": 524.7,
+      "reflectance": 0.192
+    },
+    {
+      "wavelength_nm": 534.2,
+      "reflectance": 0.2028
+    },
+    {
+      "wavelength_nm": 543.8,
+      "reflectance": 0.2089
+    },
+    {
+      "wavelength_nm": 553.4,
+      "reflectance": 0.2097
+    },
+    {
+      "wavelength_nm": 563.0,
+      "reflectance": 0.2051
+    },
+    {
+      "wavelength_nm": 572.6,
+      "reflectance": 0.1955
+    },
+    {
+      "wavelength_nm": 582.2,
+      "reflectance": 0.1818
+    },
+    {
+      "wavelength_nm": 591.8,
+      "reflectance": 0.1653
+    },
+    {
+      "wavelength_nm": 601.4,
+      "reflectance": 0.1497
+    },
+    {
+      "wavelength_nm": 611.0,
+      "reflectance": 0.1473
+    },
+    {
+      "wavelength_nm": 620.5,
+      "reflectance": 0.1449
+    },
+    {
+      "wavelength_nm": 630.1,
+      "reflectance": 0.1425
+    },
+    {
+      "wavelength_nm": 639.7,
+      "reflectance": 0.1401
+    },
+    {
+      "wavelength_nm": 649.3,
+      "reflectance": 0.1377
+    },
+    {
+      "wavelength_nm": 658.9,
+      "reflectance": 0.1353
+    },
+    {
+      "wavelength_nm": 668.5,
+      "reflectance": 0.1329
+    },
+    {
+      "wavelength_nm": 678.1,
+      "reflectance": 0.1305
+    },
+    {
+      "wavelength_nm": 687.7,
+      "reflectance": 0.2535
+    },
+    {
+      "wavelength_nm": 697.3,
+      "reflectance": 0.2802
+    },
+    {
+      "wavelength_nm": 706.8,
+      "reflectance": 0.3055
+    },
+    {
+      "wavelength_nm": 716.4,
+      "reflectance": 0.3278
+    },
+    {
+      "wavelength_nm": 726.0,
+      "reflectance": 0.3464
+    },
+    {
+      "wavelength_nm": 735.6,
+      "reflectance": 0.3611
+    },
+    {
+      "wavelength_nm": 745.2,
+      "reflectance": 0.3723
+    },
+    {
+      "wavelength_nm": 754.8,
+      "reflectance": 0.3805
+    },
+    {
+      "wavelength_nm": 764.4,
+      "reflectance": 0.3864
+    },
+    {
+      "wavelength_nm": 774.0,
+      "reflectance": 0.3906
+    },
+    {
+      "wavelength_nm": 783.6,
+      "reflectance": 0.3404
+    },
+    {
+      "wavelength_nm": 793.2,
+      "reflectance": 0.3413
+    },
+    {
+      "wavelength_nm": 802.7,
+      "reflectance": 0.3423
+    },
+    {
+      "wavelength_nm": 812.3,
+      "reflectance": 0.3433
+    },
+    {
+      "wavelength_nm": 821.9,
+      "reflectance": 0.3442
+    },
+    {
+      "wavelength_nm": 831.5,
+      "reflectance": 0.3452
+    },
+    {
+      "wavelength_nm": 841.1,
+      "reflectance": 0.3461
+    },
+    {
+      "wavelength_nm": 850.7,
+      "reflectance": 0.3471
+    },
+    {
+      "wavelength_nm": 860.3,
+      "reflectance": 0.348
+    },
+    {
+      "wavelength_nm": 869.9,
+      "reflectance": 0.3489
+    },
+    {
+      "wavelength_nm": 879.5,
+      "reflectance": 0.3497
+    },
+    {
+      "wavelength_nm": 889.0,
+      "reflectance": 0.3506
+    },
+    {
+      "wavelength_nm": 898.6,
+      "reflectance": 0.3514
+    },
+    {
+      "wavelength_nm": 908.2,
+      "reflectance": 0.3522
+    },
+    {
+      "wavelength_nm": 917.8,
+      "reflectance": 0.353
+    },
+    {
+      "wavelength_nm": 927.4,
+      "reflectance": 0.3537
+    },
+    {
+      "wavelength_nm": 937.0,
+      "reflectance": 0.3544
+    },
+    {
+      "wavelength_nm": 946.6,
+      "reflectance": 0.3551
+    },
+    {
+      "wavelength_nm": 956.2,
+      "reflectance": 0.3557
+    },
+    {
+      "wavelength_nm": 965.8,
+      "reflectance": 0.3563
+    },
+    {
+      "wavelength_nm": 975.3,
+      "reflectance": 0.3569
+    },
+    {
+      "wavelength_nm": 984.9,
+      "reflectance": 0.3574
+    },
+    {
+      "wavelength_nm": 994.5,
+      "reflectance": 0.3579
+    },
+    {
+      "wavelength_nm": 1004.1,
+      "reflectance": 0.3584
+    },
+    {
+      "wavelength_nm": 1013.7,
+      "reflectance": 0.3588
+    },
+    {
+      "wavelength_nm": 1023.3,
+      "reflectance": 0.3591
+    },
+    {
+      "wavelength_nm": 1032.9,
+      "reflectance": 0.3594
+    },
+    {
+      "wavelength_nm": 1042.5,
+      "reflectance": 0.3597
+    },
+    {
+      "wavelength_nm": 1052.1,
+      "reflectance": 0.3599
+    },
+    {
+      "wavelength_nm": 1061.6,
+      "reflectance": 0.3601
+    },
+    {
+      "wavelength_nm": 1071.2,
+      "reflectance": 0.3603
+    },
+    {
+      "wavelength_nm": 1080.8,
+      "reflectance": 0.3604
+    },
+    {
+      "wavelength_nm": 1090.4,
+      "reflectance": 0.3604
+    },
+    {
+      "wavelength_nm": 1100.0,
+      "reflectance": 0.3604
+    },
+    {
+      "wavelength_nm": 1109.6,
+      "reflectance": 0.3603
+    },
+    {
+      "wavelength_nm": 1119.2,
+      "reflectance": 0.3602
+    },
+    {
+      "wavelength_nm": 1128.8,
+      "reflectance": 0.3601
+    },
+    {
+      "wavelength_nm": 1138.4,
+      "reflectance": 0.3599
+    },
+    {
+      "wavelength_nm": 1147.9,
+      "reflectance": 0.3597
+    },
+    {
+      "wavelength_nm": 1157.5,
+      "reflectance": 0.3594
+    },
+    {
+      "wavelength_nm": 1167.1,
+      "reflectance": 0.3591
+    },
+    {
+      "wavelength_nm": 1176.7,
+      "reflectance": 0.3587
+    },
+    {
+      "wavelength_nm": 1186.3,
+      "reflectance": 0.3583
+    },
+    {
+      "wavelength_nm": 1195.9,
+      "reflectance": 0.3578
+    },
+    {
+      "wavelength_nm": 1205.5,
+      "reflectance": 0.3573
+    },
+    {
+      "wavelength_nm": 1215.1,
+      "reflectance": 0.3568
+    },
+    {
+      "wavelength_nm": 1224.7,
+      "reflectance": 0.3562
+    },
+    {
+      "wavelength_nm": 1234.2,
+      "reflectance": 0.3556
+    },
+    {
+      "wavelength_nm": 1243.8,
+      "reflectance": 0.3549
+    },
+    {
+      "wavelength_nm": 1253.4,
+      "reflectance": 0.3543
+    },
+    {
+      "wavelength_nm": 1263.0,
+      "reflectance": 0.3536
+    },
+    {
+      "wavelength_nm": 1272.6,
+      "reflectance": 0.3528
+    },
+    {
+      "wavelength_nm": 1282.2,
+      "reflectance": 0.352
+    },
+    {
+      "wavelength_nm": 1291.8,
+      "reflectance": 0.3512
+    },
+    {
+      "wavelength_nm": 1301.4,
+      "reflectance": 0.3346
+    },
+    {
+      "wavelength_nm": 1311.0,
+      "reflectance": 0.3317
+    },
+    {
+      "wavelength_nm": 1320.5,
+      "reflectance": 0.3276
+    },
+    {
+      "wavelength_nm": 1330.1,
+      "reflectance": 0.322
+    },
+    {
+      "wavelength_nm": 1339.7,
+      "reflectance": 0.3146
+    },
+    {
+      "wavelength_nm": 1349.3,
+      "reflectance": 0.3051
+    },
+    {
+      "wavelength_nm": 1358.9,
+      "reflectance": 0.2935
+    },
+    {
+      "wavelength_nm": 1368.5,
+      "reflectance": 0.2798
+    },
+    {
+      "wavelength_nm": 1378.1,
+      "reflectance": 0.2642
+    },
+    {
+      "wavelength_nm": 1387.7,
+      "reflectance": 0.2474
+    },
+    {
+      "wavelength_nm": 1397.3,
+      "reflectance": 0.2299
+    },
+    {
+      "wavelength_nm": 1406.8,
+      "reflectance": 0.2129
+    },
+    {
+      "wavelength_nm": 1416.4,
+      "reflectance": 0.1974
+    },
+    {
+      "wavelength_nm": 1426.0,
+      "reflectance": 0.1846
+    },
+    {
+      "wavelength_nm": 1435.6,
+      "reflectance": 0.1754
+    },
+    {
+      "wavelength_nm": 1445.2,
+      "reflectance": 0.1706
+    },
+    {
+      "wavelength_nm": 1454.8,
+      "reflectance": 0.1706
+    },
+    {
+      "wavelength_nm": 1464.4,
+      "reflectance": 0.1754
+    },
+    {
+      "wavelength_nm": 1474.0,
+      "reflectance": 0.1846
+    },
+    {
+      "wavelength_nm": 1483.6,
+      "reflectance": 0.1974
+    },
+    {
+      "wavelength_nm": 1493.2,
+      "reflectance": 0.2129
+    },
+    {
+      "wavelength_nm": 1502.7,
+      "reflectance": 0.2386
+    },
+    {
+      "wavelength_nm": 1512.3,
+      "reflectance": 0.2408
+    },
+    {
+      "wavelength_nm": 1521.9,
+      "reflectance": 0.243
+    },
+    {
+      "wavelength_nm": 1531.5,
+      "reflectance": 0.2451
+    },
+    {
+      "wavelength_nm": 1541.1,
+      "reflectance": 0.2472
+    },
+    {
+      "wavelength_nm": 1550.7,
+      "reflectance": 0.2493
+    },
+    {
+      "wavelength_nm": 1560.3,
+      "reflectance": 0.2513
+    },
+    {
+      "wavelength_nm": 1569.9,
+      "reflectance": 0.2533
+    },
+    {
+      "wavelength_nm": 1579.5,
+      "reflectance": 0.2552
+    },
+    {
+      "wavelength_nm": 1589.0,
+      "reflectance": 0.257
+    },
+    {
+      "wavelength_nm": 1598.6,
+      "reflectance": 0.2588
+    },
+    {
+      "wavelength_nm": 1608.2,
+      "reflectance": 0.2605
+    },
+    {
+      "wavelength_nm": 1617.8,
+      "reflectance": 0.262
+    },
+    {
+      "wavelength_nm": 1627.4,
+      "reflectance": 0.2635
+    },
+    {
+      "wavelength_nm": 1637.0,
+      "reflectance": 0.2649
+    },
+    {
+      "wavelength_nm": 1646.6,
+      "reflectance": 0.2662
+    },
+    {
+      "wavelength_nm": 1656.2,
+      "reflectance": 0.2673
+    },
+    {
+      "wavelength_nm": 1665.8,
+      "reflectance": 0.2684
+    },
+    {
+      "wavelength_nm": 1675.3,
+      "reflectance": 0.2693
+    },
+    {
+      "wavelength_nm": 1684.9,
+      "reflectance": 0.2701
+    },
+    {
+      "wavelength_nm": 1694.5,
+      "reflectance": 0.2707
+    },
+    {
+      "wavelength_nm": 1704.1,
+      "reflectance": 0.2713
+    },
+    {
+      "wavelength_nm": 1713.7,
+      "reflectance": 0.2716
+    },
+    {
+      "wavelength_nm": 1723.3,
+      "reflectance": 0.2719
+    },
+    {
+      "wavelength_nm": 1732.9,
+      "reflectance": 0.272
+    },
+    {
+      "wavelength_nm": 1742.5,
+      "reflectance": 0.272
+    },
+    {
+      "wavelength_nm": 1752.1,
+      "reflectance": 0.2718
+    },
+    {
+      "wavelength_nm": 1761.6,
+      "reflectance": 0.2715
+    },
+    {
+      "wavelength_nm": 1771.2,
+      "reflectance": 0.271
+    },
+    {
+      "wavelength_nm": 1780.8,
+      "reflectance": 0.2705
+    },
+    {
+      "wavelength_nm": 1790.4,
+      "reflectance": 0.2698
+    },
+    {
+      "wavelength_nm": 1800.0,
+      "reflectance": 0.2211
+    },
+    {
+      "wavelength_nm": 1809.6,
+      "reflectance": 0.2147
+    },
+    {
+      "wavelength_nm": 1819.2,
+      "reflectance": 0.2066
+    },
+    {
+      "wavelength_nm": 1828.8,
+      "reflectance": 0.1967
+    },
+    {
+      "wavelength_nm": 1838.4,
+      "reflectance": 0.1848
+    },
+    {
+      "wavelength_nm": 1847.9,
+      "reflectance": 0.1711
+    },
+    {
+      "wavelength_nm": 1857.5,
+      "reflectance": 0.1558
+    },
+    {
+      "wavelength_nm": 1867.1,
+      "reflectance": 0.1392
+    },
+    {
+      "wavelength_nm": 1876.7,
+      "reflectance": 0.1219
+    },
+    {
+      "wavelength_nm": 1886.3,
+      "reflectance": 0.1046
+    },
+    {
+      "wavelength_nm": 1895.9,
+      "reflectance": 0.0883
+    },
+    {
+      "wavelength_nm": 1905.5,
+      "reflectance": 0.0736
+    },
+    {
+      "wavelength_nm": 1915.1,
+      "reflectance": 0.0617
+    },
+    {
+      "wavelength_nm": 1924.7,
+      "reflectance": 0.0531
+    },
+    {
+      "wavelength_nm": 1934.2,
+      "reflectance": 0.0484
+    },
+    {
+      "wavelength_nm": 1943.8,
+      "reflectance": 0.0479
+    },
+    {
+      "wavelength_nm": 1953.4,
+      "reflectance": 0.0518
+    },
+    {
+      "wavelength_nm": 1963.0,
+      "reflectance": 0.0597
+    },
+    {
+      "wavelength_nm": 1972.6,
+      "reflectance": 0.071
+    },
+    {
+      "wavelength_nm": 1982.2,
+      "reflectance": 0.0852
+    },
+    {
+      "wavelength_nm": 1991.8,
+      "reflectance": 0.1013
+    },
+    {
+      "wavelength_nm": 2001.4,
+      "reflectance": 0.1184
+    },
+    {
+      "wavelength_nm": 2011.0,
+      "reflectance": 0.1357
+    },
+    {
+      "wavelength_nm": 2020.5,
+      "reflectance": 0.1525
+    },
+    {
+      "wavelength_nm": 2030.1,
+      "reflectance": 0.1682
+    },
+    {
+      "wavelength_nm": 2039.7,
+      "reflectance": 0.1822
+    },
+    {
+      "wavelength_nm": 2049.3,
+      "reflectance": 0.1945
+    },
+    {
+      "wavelength_nm": 2058.9,
+      "reflectance": 0.2048
+    },
+    {
+      "wavelength_nm": 2068.5,
+      "reflectance": 0.2132
+    },
+    {
+      "wavelength_nm": 2078.1,
+      "reflectance": 0.2199
+    },
+    {
+      "wavelength_nm": 2087.7,
+      "reflectance": 0.2251
+    },
+    {
+      "wavelength_nm": 2097.3,
+      "reflectance": 0.229
+    },
+    {
+      "wavelength_nm": 2106.8,
+      "reflectance": 0.1217
+    },
+    {
+      "wavelength_nm": 2116.4,
+      "reflectance": 0.1207
+    },
+    {
+      "wavelength_nm": 2126.0,
+      "reflectance": 0.1197
+    },
+    {
+      "wavelength_nm": 2135.6,
+      "reflectance": 0.1188
+    },
+    {
+      "wavelength_nm": 2145.2,
+      "reflectance": 0.1178
+    },
+    {
+      "wavelength_nm": 2154.8,
+      "reflectance": 0.1168
+    },
+    {
+      "wavelength_nm": 2164.4,
+      "reflectance": 0.1158
+    },
+    {
+      "wavelength_nm": 2174.0,
+      "reflectance": 0.1149
+    },
+    {
+      "wavelength_nm": 2183.6,
+      "reflectance": 0.1139
+    },
+    {
+      "wavelength_nm": 2193.2,
+      "reflectance": 0.1129
+    },
+    {
+      "wavelength_nm": 2202.7,
+      "reflectance": 0.1119
+    },
+    {
+      "wavelength_nm": 2212.3,
+      "reflectance": 0.1109
+    },
+    {
+      "wavelength_nm": 2221.9,
+      "reflectance": 0.11
+    },
+    {
+      "wavelength_nm": 2231.5,
+      "reflectance": 0.109
+    },
+    {
+      "wavelength_nm": 2241.1,
+      "reflectance": 0.108
+    },
+    {
+      "wavelength_nm": 2250.7,
+      "reflectance": 0.107
+    },
+    {
+      "wavelength_nm": 2260.3,
+      "reflectance": 0.1061
+    },
+    {
+      "wavelength_nm": 2269.9,
+      "reflectance": 0.1051
+    },
+    {
+      "wavelength_nm": 2279.5,
+      "reflectance": 0.1041
+    },
+    {
+      "wavelength_nm": 2289.0,
+      "reflectance": 0.1031
+    },
+    {
+      "wavelength_nm": 2298.6,
+      "reflectance": 0.1021
+    },
+    {
+      "wavelength_nm": 2308.2,
+      "reflectance": 0.1012
+    },
+    {
+      "wavelength_nm": 2317.8,
+      "reflectance": 0.1002
+    },
+    {
+      "wavelength_nm": 2327.4,
+      "reflectance": 0.0992
+    },
+    {
+      "wavelength_nm": 2337.0,
+      "reflectance": 0.0982
+    },
+    {
+      "wavelength_nm": 2346.6,
+      "reflectance": 0.0972
+    },
+    {
+      "wavelength_nm": 2356.2,
+      "reflectance": 0.0963
+    },
+    {
+      "wavelength_nm": 2365.8,
+      "reflectance": 0.0953
+    },
+    {
+      "wavelength_nm": 2375.3,
+      "reflectance": 0.0943
+    },
+    {
+      "wavelength_nm": 2384.9,
+      "reflectance": 0.0933
+    },
+    {
+      "wavelength_nm": 2394.5,
+      "reflectance": 0.0924
+    },
+    {
+      "wavelength_nm": 2404.1,
+      "reflectance": 0.0914
+    },
+    {
+      "wavelength_nm": 2413.7,
+      "reflectance": 0.0904
+    },
+    {
+      "wavelength_nm": 2423.3,
+      "reflectance": 0.0894
+    },
+    {
+      "wavelength_nm": 2432.9,
+      "reflectance": 0.0884
+    },
+    {
+      "wavelength_nm": 2442.5,
+      "reflectance": 0.0875
+    },
+    {
+      "wavelength_nm": 2452.1,
+      "reflectance": 0.0865
+    },
+    {
+      "wavelength_nm": 2461.6,
+      "reflectance": 0.0855
+    },
+    {
+      "wavelength_nm": 2471.2,
+      "reflectance": 0.0845
+    },
+    {
+      "wavelength_nm": 2480.8,
+      "reflectance": 0.0836
+    },
+    {
+      "wavelength_nm": 2490.4,
+      "reflectance": 0.0826
+    },
+    {
+      "wavelength_nm": 2500.0,
+      "reflectance": 0.0816
+    }
+  ],
+  "T_0": [
+    {
+      "wavelength_nm": 400.0,
+      "reflectance": 0.12
+    },
+    {
+      "wavelength_nm": 409.6,
+      "reflectance": 0.121
+    },
+    {
+      "wavelength_nm": 419.2,
+      "reflectance": 0.122
+    },
+    {
+      "wavelength_nm": 428.8,
+      "reflectance": 0.123
+    },
+    {
+      "wavelength_nm": 438.4,
+      "reflectance": 0.124
+    },
+    {
+      "wavelength_nm": 447.9,
+      "reflectance": 0.125
+    },
+    {
+      "wavelength_nm": 457.5,
+      "reflectance": 0.126
+    },
+    {
+      "wavelength_nm": 467.1,
+      "reflectance": 0.127
+    },
+    {
+      "wavelength_nm": 476.7,
+      "reflectance": 0.128
+    },
+    {
+      "wavelength_nm": 486.3,
+      "reflectance": 0.129
+    },
+    {
+      "wavelength_nm": 495.9,
+      "reflectance": 0.13
+    },
+    {
+      "wavelength_nm": 505.5,
+      "reflectance": 0.1311
+    },
+    {
+      "wavelength_nm": 515.1,
+      "reflectance": 0.1321
+    },
+    {
+      "wavelength_nm": 524.7,
+      "reflectance": 0.1331
+    },
+    {
+      "wavelength_nm": 534.2,
+      "reflectance": 0.1341
+    },
+    {
+      "wavelength_nm": 543.8,
+      "reflectance": 0.1351
+    },
+    {
+      "wavelength_nm": 553.4,
+      "reflectance": 0.1361
+    },
+    {
+      "wavelength_nm": 563.0,
+      "reflectance": 0.1371
+    },
+    {
+      "wavelength_nm": 572.6,
+      "reflectance": 0.1381
+    },
+    {
+      "wavelength_nm": 582.2,
+      "reflectance": 0.1391
+    },
+    {
+      "wavelength_nm": 591.8,
+      "reflectance": 0.1401
+    },
+    {
+      "wavelength_nm": 601.4,
+      "reflectance": 0.1411
+    },
+    {
+      "wavelength_nm": 611.0,
+      "reflectance": 0.1421
+    },
+    {
+      "wavelength_nm": 620.5,
+      "reflectance": 0.1431
+    },
+    {
+      "wavelength_nm": 630.1,
+      "reflectance": 0.1441
+    },
+    {
+      "wavelength_nm": 639.7,
+      "reflectance": 0.1451
+    },
+    {
+      "wavelength_nm": 649.3,
+      "reflectance": 0.1461
+    },
+    {
+      "wavelength_nm": 658.9,
+      "reflectance": 0.1471
+    },
+    {
+      "wavelength_nm": 668.5,
+      "reflectance": 0.1481
+    },
+    {
+      "wavelength_nm": 678.1,
+      "reflectance": 0.1491
+    },
+    {
+      "wavelength_nm": 687.7,
+      "reflectance": 0.1501
+    },
+    {
+      "wavelength_nm": 697.3,
+      "reflectance": 0.1511
+    },
+    {
+      "wavelength_nm": 706.8,
+      "reflectance": 0.1521
+    },
+    {
+      "wavelength_nm": 716.4,
+      "reflectance": 0.1532
+    },
+    {
+      "wavelength_nm": 726.0,
+      "reflectance": 0.1542
+    },
+    {
+      "wavelength_nm": 735.6,
+      "reflectance": 0.1552
+    },
+    {
+      "wavelength_nm": 745.2,
+      "reflectance": 0.1562
+    },
+    {
+      "wavelength_nm": 754.8,
+      "reflectance": 0.1572
+    },
+    {
+      "wavelength_nm": 764.4,
+      "reflectance": 0.1582
+    },
+    {
+      "wavelength_nm": 774.0,
+      "reflectance": 0.1592
+    },
+    {
+      "wavelength_nm": 783.6,
+      "reflectance": 0.1602
+    },
+    {
+      "wavelength_nm": 793.2,
+      "reflectance": 0.1612
+    },
+    {
+      "wavelength_nm": 802.7,
+      "reflectance": 0.1622
+    },
+    {
+      "wavelength_nm": 812.3,
+      "reflectance": 0.1632
+    },
+    {
+      "wavelength_nm": 821.9,
+      "reflectance": 0.1642
+    },
+    {
+      "wavelength_nm": 831.5,
+      "reflectance": 0.1652
+    },
+    {
+      "wavelength_nm": 841.1,
+      "reflectance": 0.1662
+    },
+    {
+      "wavelength_nm": 850.7,
+      "reflectance": 0.1672
+    },
+    {
+      "wavelength_nm": 860.3,
+      "reflectance": 0.1682
+    },
+    {
+      "wavelength_nm": 869.9,
+      "reflectance": 0.1692
+    },
+    {
+      "wavelength_nm": 879.5,
+      "reflectance": 0.1702
+    },
+    {
+      "wavelength_nm": 889.0,
+      "reflectance": 0.1712
+    },
+    {
+      "wavelength_nm": 898.6,
+      "reflectance": 0.1722
+    },
+    {
+      "wavelength_nm": 908.2,
+      "reflectance": 0.1732
+    },
+    {
+      "wavelength_nm": 917.8,
+      "reflectance": 0.1742
+    },
+    {
+      "wavelength_nm": 927.4,
+      "reflectance": 0.1753
+    },
+    {
+      "wavelength_nm": 937.0,
+      "reflectance": 0.1763
+    },
+    {
+      "wavelength_nm": 946.6,
+      "reflectance": 0.1773
+    },
+    {
+      "wavelength_nm": 956.2,
+      "reflectance": 0.1783
+    },
+    {
+      "wavelength_nm": 965.8,
+      "reflectance": 0.1793
+    },
+    {
+      "wavelength_nm": 975.3,
+      "reflectance": 0.1803
+    },
+    {
+      "wavelength_nm": 984.9,
+      "reflectance": 0.1813
+    },
+    {
+      "wavelength_nm": 994.5,
+      "reflectance": 0.1823
+    },
+    {
+      "wavelength_nm": 1004.1,
+      "reflectance": 0.1833
+    },
+    {
+      "wavelength_nm": 1013.7,
+      "reflectance": 0.1843
+    },
+    {
+      "wavelength_nm": 1023.3,
+      "reflectance": 0.1853
+    },
+    {
+      "wavelength_nm": 1032.9,
+      "reflectance": 0.1863
+    },
+    {
+      "wavelength_nm": 1042.5,
+      "reflectance": 0.1873
+    },
+    {
+      "wavelength_nm": 1052.1,
+      "reflectance": 0.1883
+    },
+    {
+      "wavelength_nm": 1061.6,
+      "reflectance": 0.1893
+    },
+    {
+      "wavelength_nm": 1071.2,
+      "reflectance": 0.1903
+    },
+    {
+      "wavelength_nm": 1080.8,
+      "reflectance": 0.1913
+    },
+    {
+      "wavelength_nm": 1090.4,
+      "reflectance": 0.1923
+    },
+    {
+      "wavelength_nm": 1100.0,
+      "reflectance": 0.1933
+    },
+    {
+      "wavelength_nm": 1109.6,
+      "reflectance": 0.1943
+    },
+    {
+      "wavelength_nm": 1119.2,
+      "reflectance": 0.1953
+    },
+    {
+      "wavelength_nm": 1128.8,
+      "reflectance": 0.1963
+    },
+    {
+      "wavelength_nm": 1138.4,
+      "reflectance": 0.1974
+    },
+    {
+      "wavelength_nm": 1147.9,
+      "reflectance": 0.1984
+    },
+    {
+      "wavelength_nm": 1157.5,
+      "reflectance": 0.1994
+    },
+    {
+      "wavelength_nm": 1167.1,
+      "reflectance": 0.2004
+    },
+    {
+      "wavelength_nm": 1176.7,
+      "reflectance": 0.2014
+    },
+    {
+      "wavelength_nm": 1186.3,
+      "reflectance": 0.2024
+    },
+    {
+      "wavelength_nm": 1195.9,
+      "reflectance": 0.2034
+    },
+    {
+      "wavelength_nm": 1205.5,
+      "reflectance": 0.2044
+    },
+    {
+      "wavelength_nm": 1215.1,
+      "reflectance": 0.2054
+    },
+    {
+      "wavelength_nm": 1224.7,
+      "reflectance": 0.2064
+    },
+    {
+      "wavelength_nm": 1234.2,
+      "reflectance": 0.2074
+    },
+    {
+      "wavelength_nm": 1243.8,
+      "reflectance": 0.2084
+    },
+    {
+      "wavelength_nm": 1253.4,
+      "reflectance": 0.2094
+    },
+    {
+      "wavelength_nm": 1263.0,
+      "reflectance": 0.2104
+    },
+    {
+      "wavelength_nm": 1272.6,
+      "reflectance": 0.2114
+    },
+    {
+      "wavelength_nm": 1282.2,
+      "reflectance": 0.2124
+    },
+    {
+      "wavelength_nm": 1291.8,
+      "reflectance": 0.2134
+    },
+    {
+      "wavelength_nm": 1301.4,
+      "reflectance": 0.2144
+    },
+    {
+      "wavelength_nm": 1311.0,
+      "reflectance": 0.2154
+    },
+    {
+      "wavelength_nm": 1320.5,
+      "reflectance": 0.2164
+    },
+    {
+      "wavelength_nm": 1330.1,
+      "reflectance": 0.2174
+    },
+    {
+      "wavelength_nm": 1339.7,
+      "reflectance": 0.2184
+    },
+    {
+      "wavelength_nm": 1349.3,
+      "reflectance": 0.2195
+    },
+    {
+      "wavelength_nm": 1358.9,
+      "reflectance": 0.2205
+    },
+    {
+      "wavelength_nm": 1368.5,
+      "reflectance": 0.2215
+    },
+    {
+      "wavelength_nm": 1378.1,
+      "reflectance": 0.2225
+    },
+    {
+      "wavelength_nm": 1387.7,
+      "reflectance": 0.2235
+    },
+    {
+      "wavelength_nm": 1397.3,
+      "reflectance": 0.2245
+    },
+    {
+      "wavelength_nm": 1406.8,
+      "reflectance": 0.2255
+    },
+    {
+      "wavelength_nm": 1416.4,
+      "reflectance": 0.2265
+    },
+    {
+      "wavelength_nm": 1426.0,
+      "reflectance": 0.2275
+    },
+    {
+      "wavelength_nm": 1435.6,
+      "reflectance": 0.2285
+    },
+    {
+      "wavelength_nm": 1445.2,
+      "reflectance": 0.2295
+    },
+    {
+      "wavelength_nm": 1454.8,
+      "reflectance": 0.2305
+    },
+    {
+      "wavelength_nm": 1464.4,
+      "reflectance": 0.2315
+    },
+    {
+      "wavelength_nm": 1474.0,
+      "reflectance": 0.2325
+    },
+    {
+      "wavelength_nm": 1483.6,
+      "reflectance": 0.2335
+    },
+    {
+      "wavelength_nm": 1493.2,
+      "reflectance": 0.2345
+    },
+    {
+      "wavelength_nm": 1502.7,
+      "reflectance": 0.2355
+    },
+    {
+      "wavelength_nm": 1512.3,
+      "reflectance": 0.2365
+    },
+    {
+      "wavelength_nm": 1521.9,
+      "reflectance": 0.2375
+    },
+    {
+      "wavelength_nm": 1531.5,
+      "reflectance": 0.2385
+    },
+    {
+      "wavelength_nm": 1541.1,
+      "reflectance": 0.2395
+    },
+    {
+      "wavelength_nm": 1550.7,
+      "reflectance": 0.2405
+    },
+    {
+      "wavelength_nm": 1560.3,
+      "reflectance": 0.2416
+    },
+    {
+      "wavelength_nm": 1569.9,
+      "reflectance": 0.2426
+    },
+    {
+      "wavelength_nm": 1579.5,
+      "reflectance": 0.2436
+    },
+    {
+      "wavelength_nm": 1589.0,
+      "reflectance": 0.2446
+    },
+    {
+      "wavelength_nm": 1598.6,
+      "reflectance": 0.2456
+    },
+    {
+      "wavelength_nm": 1608.2,
+      "reflectance": 0.2466
+    },
+    {
+      "wavelength_nm": 1617.8,
+      "reflectance": 0.2476
+    },
+    {
+      "wavelength_nm": 1627.4,
+      "reflectance": 0.2486
+    },
+    {
+      "wavelength_nm": 1637.0,
+      "reflectance": 0.2496
+    },
+    {
+      "wavelength_nm": 1646.6,
+      "reflectance": 0.2506
+    },
+    {
+      "wavelength_nm": 1656.2,
+      "reflectance": 0.2516
+    },
+    {
+      "wavelength_nm": 1665.8,
+      "reflectance": 0.2526
+    },
+    {
+      "wavelength_nm": 1675.3,
+      "reflectance": 0.2536
+    },
+    {
+      "wavelength_nm": 1684.9,
+      "reflectance": 0.2546
+    },
+    {
+      "wavelength_nm": 1694.5,
+      "reflectance": 0.2556
+    },
+    {
+      "wavelength_nm": 1704.1,
+      "reflectance": 0.2566
+    },
+    {
+      "wavelength_nm": 1713.7,
+      "reflectance": 0.2576
+    },
+    {
+      "wavelength_nm": 1723.3,
+      "reflectance": 0.2586
+    },
+    {
+      "wavelength_nm": 1732.9,
+      "reflectance": 0.2596
+    },
+    {
+      "wavelength_nm": 1742.5,
+      "reflectance": 0.2606
+    },
+    {
+      "wavelength_nm": 1752.1,
+      "reflectance": 0.2616
+    },
+    {
+      "wavelength_nm": 1761.6,
+      "reflectance": 0.2626
+    },
+    {
+      "wavelength_nm": 1771.2,
+      "reflectance": 0.2637
+    },
+    {
+      "wavelength_nm": 1780.8,
+      "reflectance": 0.2647
+    },
+    {
+      "wavelength_nm": 1790.4,
+      "reflectance": 0.2657
+    },
+    {
+      "wavelength_nm": 1800.0,
+      "reflectance": 0.2667
+    },
+    {
+      "wavelength_nm": 1809.6,
+      "reflectance": 0.2677
+    },
+    {
+      "wavelength_nm": 1819.2,
+      "reflectance": 0.2687
+    },
+    {
+      "wavelength_nm": 1828.8,
+      "reflectance": 0.2697
+    },
+    {
+      "wavelength_nm": 1838.4,
+      "reflectance": 0.2707
+    },
+    {
+      "wavelength_nm": 1847.9,
+      "reflectance": 0.2717
+    },
+    {
+      "wavelength_nm": 1857.5,
+      "reflectance": 0.2727
+    },
+    {
+      "wavelength_nm": 1867.1,
+      "reflectance": 0.2737
+    },
+    {
+      "wavelength_nm": 1876.7,
+      "reflectance": 0.2747
+    },
+    {
+      "wavelength_nm": 1886.3,
+      "reflectance": 0.2757
+    },
+    {
+      "wavelength_nm": 1895.9,
+      "reflectance": 0.2767
+    },
+    {
+      "wavelength_nm": 1905.5,
+      "reflectance": 0.2777
+    },
+    {
+      "wavelength_nm": 1915.1,
+      "reflectance": 0.2787
+    },
+    {
+      "wavelength_nm": 1924.7,
+      "reflectance": 0.2797
+    },
+    {
+      "wavelength_nm": 1934.2,
+      "reflectance": 0.2807
+    },
+    {
+      "wavelength_nm": 1943.8,
+      "reflectance": 0.2817
+    },
+    {
+      "wavelength_nm": 1953.4,
+      "reflectance": 0.2827
+    },
+    {
+      "wavelength_nm": 1963.0,
+      "reflectance": 0.2837
+    },
+    {
+      "wavelength_nm": 1972.6,
+      "reflectance": 0.2847
+    },
+    {
+      "wavelength_nm": 1982.2,
+      "reflectance": 0.2858
+    },
+    {
+      "wavelength_nm": 1991.8,
+      "reflectance": 0.2868
+    },
+    {
+      "wavelength_nm": 2001.4,
+      "reflectance": 0.2878
+    },
+    {
+      "wavelength_nm": 2011.0,
+      "reflectance": 0.2888
+    },
+    {
+      "wavelength_nm": 2020.5,
+      "reflectance": 0.2898
+    },
+    {
+      "wavelength_nm": 2030.1,
+      "reflectance": 0.2908
+    },
+    {
+      "wavelength_nm": 2039.7,
+      "reflectance": 0.2918
+    },
+    {
+      "wavelength_nm": 2049.3,
+      "reflectance": 0.2928
+    },
+    {
+      "wavelength_nm": 2058.9,
+      "reflectance": 0.2938
+    },
+    {
+      "wavelength_nm": 2068.5,
+      "reflectance": 0.2948
+    },
+    {
+      "wavelength_nm": 2078.1,
+      "reflectance": 0.2958
+    },
+    {
+      "wavelength_nm": 2087.7,
+      "reflectance": 0.2968
+    },
+    {
+      "wavelength_nm": 2097.3,
+      "reflectance": 0.2978
+    },
+    {
+      "wavelength_nm": 2106.8,
+      "reflectance": 0.2988
+    },
+    {
+      "wavelength_nm": 2116.4,
+      "reflectance": 0.2998
+    },
+    {
+      "wavelength_nm": 2126.0,
+      "reflectance": 0.3008
+    },
+    {
+      "wavelength_nm": 2135.6,
+      "reflectance": 0.3018
+    },
+    {
+      "wavelength_nm": 2145.2,
+      "reflectance": 0.3028
+    },
+    {
+      "wavelength_nm": 2154.8,
+      "reflectance": 0.3038
+    },
+    {
+      "wavelength_nm": 2164.4,
+      "reflectance": 0.3048
+    },
+    {
+      "wavelength_nm": 2174.0,
+      "reflectance": 0.3058
+    },
+    {
+      "wavelength_nm": 2183.6,
+      "reflectance": 0.3068
+    },
+    {
+      "wavelength_nm": 2193.2,
+      "reflectance": 0.3079
+    },
+    {
+      "wavelength_nm": 2202.7,
+      "reflectance": 0.3089
+    },
+    {
+      "wavelength_nm": 2212.3,
+      "reflectance": 0.3099
+    },
+    {
+      "wavelength_nm": 2221.9,
+      "reflectance": 0.3109
+    },
+    {
+      "wavelength_nm": 2231.5,
+      "reflectance": 0.3119
+    },
+    {
+      "wavelength_nm": 2241.1,
+      "reflectance": 0.3129
+    },
+    {
+      "wavelength_nm": 2250.7,
+      "reflectance": 0.3139
+    },
+    {
+      "wavelength_nm": 2260.3,
+      "reflectance": 0.3149
+    },
+    {
+      "wavelength_nm": 2269.9,
+      "reflectance": 0.3159
+    },
+    {
+      "wavelength_nm": 2279.5,
+      "reflectance": 0.3169
+    },
+    {
+      "wavelength_nm": 2289.0,
+      "reflectance": 0.3179
+    },
+    {
+      "wavelength_nm": 2298.6,
+      "reflectance": 0.3189
+    },
+    {
+      "wavelength_nm": 2308.2,
+      "reflectance": 0.3199
+    },
+    {
+      "wavelength_nm": 2317.8,
+      "reflectance": 0.3209
+    },
+    {
+      "wavelength_nm": 2327.4,
+      "reflectance": 0.3219
+    },
+    {
+      "wavelength_nm": 2337.0,
+      "reflectance": 0.3229
+    },
+    {
+      "wavelength_nm": 2346.6,
+      "reflectance": 0.3239
+    },
+    {
+      "wavelength_nm": 2356.2,
+      "reflectance": 0.3249
+    },
+    {
+      "wavelength_nm": 2365.8,
+      "reflectance": 0.3259
+    },
+    {
+      "wavelength_nm": 2375.3,
+      "reflectance": 0.3269
+    },
+    {
+      "wavelength_nm": 2384.9,
+      "reflectance": 0.3279
+    },
+    {
+      "wavelength_nm": 2394.5,
+      "reflectance": 0.3289
+    },
+    {
+      "wavelength_nm": 2404.1,
+      "reflectance": 0.33
+    },
+    {
+      "wavelength_nm": 2413.7,
+      "reflectance": 0.331
+    },
+    {
+      "wavelength_nm": 2423.3,
+      "reflectance": 0.332
+    },
+    {
+      "wavelength_nm": 2432.9,
+      "reflectance": 0.333
+    },
+    {
+      "wavelength_nm": 2442.5,
+      "reflectance": 0.334
+    },
+    {
+      "wavelength_nm": 2452.1,
+      "reflectance": 0.335
+    },
+    {
+      "wavelength_nm": 2461.6,
+      "reflectance": 0.336
+    },
+    {
+      "wavelength_nm": 2471.2,
+      "reflectance": 0.337
+    },
+    {
+      "wavelength_nm": 2480.8,
+      "reflectance": 0.338
+    },
+    {
+      "wavelength_nm": 2490.4,
+      "reflectance": 0.339
+    },
+    {
+      "wavelength_nm": 2500.0,
+      "reflectance": 0.34
+    }
+  ]
+}

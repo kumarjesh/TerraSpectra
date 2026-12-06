@@ -1,0 +1,102 @@
+{
+  "T_minus_21": {
+    "id": "T_minus_21",
+    "day_offset": -21,
+    "title": "Day -21 (Pre-Symptomatic)",
+    "biological_status": "Pre-Symptomatic Fungal Inoculation",
+    "lead_time_weeks": 3,
+    "affected_acres": 4.4,
+    "chemical_savings_pct": 99.5,
+    "visual_manifestation": "Strictly invisible to human eyes & standard RGB cameras (foliage appears 100% green)",
+    "spectral_signature_description": "20 nm Red-Edge Blue Shift (706 nm vs 726 nm healthy baseline)",
+    "red_edge_inflection_nm": 706.0,
+    "ndvi": 0.74,
+    "pri": -0.038,
+    "spread_radius_px": 28,
+    "peak_intensity": 0.94,
+    "raster_png": "C:\\Users\\satis\\OneDrive\\Desktop\\TerraSpectra\\data\\temporal\\risk_map_T_minus_21.png",
+    "raster_url": "/api/v1/temporal/risk-map?stage=T_minus_21",
+    "metrics": {
+      "critical_acres": 6.1,
+      "buffer_acres": 12.4,
+      "healthy_acres": 981.5,
+      "lead_time_days": 21,
+      "chemical_savings_pct": 99.5
+    }
+  },
+  "T_minus_14": {
+    "id": "T_minus_14",
+    "day_offset": -14,
+    "title": "Day -14 (Cellular Dehydration)",
+    "biological_status": "Mesophyll Breakdown & Water Loss",
+    "lead_time_weeks": 2,
+    "affected_acres": 12.8,
+    "chemical_savings_pct": 96.8,
+    "visual_manifestation": "Sub-visual dull green tint; undetectable in commercial satellite RGB imagery",
+    "spectral_signature_description": "Water absorption band collapse at 970 nm & 1200 nm, 15% NIR plateau decline",
+    "red_edge_inflection_nm": 698.0,
+    "ndvi": 0.61,
+    "pri": -0.062,
+    "spread_radius_px": 48,
+    "peak_intensity": 0.96,
+    "raster_png": "C:\\Users\\satis\\OneDrive\\Desktop\\TerraSpectra\\data\\temporal\\risk_map_T_minus_14.png",
+    "raster_url": "/api/v1/temporal/risk-map?stage=T_minus_14",
+    "metrics": {
+      "critical_acres": 18.6,
+      "buffer_acres": 36.8,
+      "healthy_acres": 944.6,
+      "lead_time_days": 14,
+      "chemical_savings_pct": 96.8
+    }
+  },
+  "T_minus_7": {
+    "id": "T_minus_7",
+    "day_offset": -7,
+    "title": "Day -7 (Initial Chlorosis)",
+    "biological_status": "Chlorophyll a/b Destruction",
+    "lead_time_weeks": 1,
+    "affected_acres": 31.5,
+    "chemical_savings_pct": 91.2,
+    "visual_manifestation": "Faint foliar yellowing / chlorotic spots visible during close physical ground scouting",
+    "spectral_signature_description": "Red absorption pit at 680 nm flattens; severe slope degradation across 680-750 nm",
+    "red_edge_inflection_nm": 690.0,
+    "ndvi": 0.44,
+    "pri": -0.095,
+    "spread_radius_px": 75,
+    "peak_intensity": 0.98,
+    "raster_png": "C:\\Users\\satis\\OneDrive\\Desktop\\TerraSpectra\\data\\temporal\\risk_map_T_minus_7.png",
+    "raster_url": "/api/v1/temporal/risk-map?stage=T_minus_7",
+    "metrics": {
+      "critical_acres": 47.7,
+      "buffer_acres": 89.5,
+      "healthy_acres": 862.8,
+      "lead_time_days": 7,
+      "chemical_savings_pct": 91.2
+    }
+  },
+  "T_0": {
+    "id": "T_0",
+    "day_offset": 0,
+    "title": "Day 0 (Macroscopic Necrosis)",
+    "biological_status": "Severe Necrotic Lesions & Crop Damage",
+    "lead_time_weeks": 0,
+    "affected_acres": 64.2,
+    "chemical_savings_pct": 81.5,
+    "visual_manifestation": "Macroscopic dark brown lesions, severe leaf wilting, and widespread foliar death",
+    "spectral_signature_description": "Complete breakdown of vegetative spectral structure; flat reflectance curve",
+    "red_edge_inflection_nm": 682.0,
+    "ndvi": 0.28,
+    "pri": -0.142,
+    "spread_radius_px": 105,
+    "peak_intensity": 0.99,
+    "raster_png": "C:\\Users\\satis\\OneDrive\\Desktop\\TerraSpectra\\data\\temporal\\risk_map_T_0.png",
+    "raster_url": "/api/v1/temporal/risk-map?stage=T_0",
+    "metrics": {
+      "critical_acres": 95.1,
+      "buffer_acres": 175.6,
+      "healthy_acres": 729.3,
+      "lead_time_days": 0,
+      "chemical_savings_pct": 81.5
+    }
+  }
+}
