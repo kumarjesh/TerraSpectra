@@ -1,0 +1,8266 @@
+{
+  "type": "FeatureCollection",
+  "name": "TerraSpectra_Precision_Spray_Prescription_VRA",
+  "metadata": {
+    "farm_name": "Punjab 1,000-Acre Agricultural Belt (India)",
+    "total_farm_acres": 1000.0,
+    "prescribed_at": "2026-11-30 10:24:02 UTC",
+    "acreage_breakdown": {
+      "healthy_zero_spray_acres": 897.6,
+      "buffer_preventative_acres": 40.8,
+      "critical_curative_acres": 61.2
+    },
+    "chemical_volumes": {
+      "blanket_spray_volume_liters": 3500.0,
+      "terraspectra_targeted_volume_liters": 263.16,
+      "saved_chemical_volume_liters": 3236.84,
+      "chemical_reduction_percentage": 92.48
+    },
+    "financial_impact": {
+      "chemical_unit_cost_usd_per_liter": 45.0,
+      "blanket_spray_cost_usd": 157500.0,
+      "terraspectra_cost_usd": 11842.2,
+      "net_cost_savings_usd": 145657.8
+    },
+    "machinery_compatibility": [
+      "John Deere Operations Center (GS4 / Gen 4 CommandCenter)",
+      "Case IH AFS Pro 700 / 1200",
+      "Trimble GFX-750 / TMX-2050",
+      "DJI Agras T40 / T50 Agricultural Spray Drones"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ZONE_001",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1895,
+              30.7591
+            ],
+            [
+              76.191,
+              30.7591
+            ],
+            [
+              76.191,
+              30.7578
+            ],
+            [
+              76.1895,
+              30.7578
+            ],
+            [
+              76.1895,
+              30.7591
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_001",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_002",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.191,
+              30.7591
+            ],
+            [
+              76.1925,
+              30.7591
+            ],
+            [
+              76.1925,
+              30.7578
+            ],
+            [
+              76.191,
+              30.7578
+            ],
+            [
+              76.191,
+              30.7591
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_002",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_003",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1925,
+              30.7591
+            ],
+            [
+              76.194,
+              30.7591
+            ],
+            [
+              76.194,
+              30.7578
+            ],
+            [
+              76.1925,
+              30.7578
+            ],
+            [
+              76.1925,
+              30.7591
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_003",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_004",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.194,
+              30.7591
+            ],
+            [
+              76.1955,
+              30.7591
+            ],
+            [
+              76.1955,
+              30.7578
+            ],
+            [
+              76.194,
+              30.7578
+            ],
+            [
+              76.194,
+              30.7591
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_004",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_005",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1955,
+              30.7591
+            ],
+            [
+              76.197,
+              30.7591
+            ],
+            [
+              76.197,
+              30.7578
+            ],
+            [
+              76.1955,
+              30.7578
+            ],
+            [
+              76.1955,
+              30.7591
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_005",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_006",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.197,
+              30.7591
+            ],
+            [
+              76.1985,
+              30.7591
+            ],
+            [
+              76.1985,
+              30.7578
+            ],
+            [
+              76.197,
+              30.7578
+            ],
+            [
+              76.197,
+              30.7591
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_006",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_007",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1985,
+              30.7591
+            ],
+            [
+              76.2,
+              30.7591
+            ],
+            [
+              76.2,
+              30.7578
+            ],
+            [
+              76.1985,
+              30.7578
+            ],
+            [
+              76.1985,
+              30.7591
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_007",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_008",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2,
+              30.7591
+            ],
+            [
+              76.2015,
+              30.7591
+            ],
+            [
+              76.2015,
+              30.7578
+            ],
+            [
+              76.2,
+              30.7578
+            ],
+            [
+              76.2,
+              30.7591
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_008",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_009",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2015,
+              30.7591
+            ],
+            [
+              76.203,
+              30.7591
+            ],
+            [
+              76.203,
+              30.7578
+            ],
+            [
+              76.2015,
+              30.7578
+            ],
+            [
+              76.2015,
+              30.7591
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_009",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_010",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.203,
+              30.7591
+            ],
+            [
+              76.2045,
+              30.7591
+            ],
+            [
+              76.2045,
+              30.7578
+            ],
+            [
+              76.203,
+              30.7578
+            ],
+            [
+              76.203,
+              30.7591
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_010",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_011",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2045,
+              30.7591
+            ],
+            [
+              76.206,
+              30.7591
+            ],
+            [
+              76.206,
+              30.7578
+            ],
+            [
+              76.2045,
+              30.7578
+            ],
+            [
+              76.2045,
+              30.7591
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_011",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_012",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.206,
+              30.7591
+            ],
+            [
+              76.2075,
+              30.7591
+            ],
+            [
+              76.2075,
+              30.7578
+            ],
+            [
+              76.206,
+              30.7578
+            ],
+            [
+              76.206,
+              30.7591
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_012",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_013",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2075,
+              30.7591
+            ],
+            [
+              76.209,
+              30.7591
+            ],
+            [
+              76.209,
+              30.7578
+            ],
+            [
+              76.2075,
+              30.7578
+            ],
+            [
+              76.2075,
+              30.7591
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_013",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_014",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.209,
+              30.7591
+            ],
+            [
+              76.2105,
+              30.7591
+            ],
+            [
+              76.2105,
+              30.7578
+            ],
+            [
+              76.209,
+              30.7578
+            ],
+            [
+              76.209,
+              30.7591
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_014",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_015",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1895,
+              30.7578
+            ],
+            [
+              76.191,
+              30.7578
+            ],
+            [
+              76.191,
+              30.7565
+            ],
+            [
+              76.1895,
+              30.7565
+            ],
+            [
+              76.1895,
+              30.7578
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_015",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_016",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.191,
+              30.7578
+            ],
+            [
+              76.1925,
+              30.7578
+            ],
+            [
+              76.1925,
+              30.7565
+            ],
+            [
+              76.191,
+              30.7565
+            ],
+            [
+              76.191,
+              30.7578
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_016",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_017",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1925,
+              30.7578
+            ],
+            [
+              76.194,
+              30.7578
+            ],
+            [
+              76.194,
+              30.7565
+            ],
+            [
+              76.1925,
+              30.7565
+            ],
+            [
+              76.1925,
+              30.7578
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_017",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_018",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.194,
+              30.7578
+            ],
+            [
+              76.1955,
+              30.7578
+            ],
+            [
+              76.1955,
+              30.7565
+            ],
+            [
+              76.194,
+              30.7565
+            ],
+            [
+              76.194,
+              30.7578
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_018",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_019",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1955,
+              30.7578
+            ],
+            [
+              76.197,
+              30.7578
+            ],
+            [
+              76.197,
+              30.7565
+            ],
+            [
+              76.1955,
+              30.7565
+            ],
+            [
+              76.1955,
+              30.7578
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_019",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_020",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.197,
+              30.7578
+            ],
+            [
+              76.1985,
+              30.7578
+            ],
+            [
+              76.1985,
+              30.7565
+            ],
+            [
+              76.197,
+              30.7565
+            ],
+            [
+              76.197,
+              30.7578
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_020",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_021",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1985,
+              30.7578
+            ],
+            [
+              76.2,
+              30.7578
+            ],
+            [
+              76.2,
+              30.7565
+            ],
+            [
+              76.1985,
+              30.7565
+            ],
+            [
+              76.1985,
+              30.7578
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_021",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_022",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2,
+              30.7578
+            ],
+            [
+              76.2015,
+              30.7578
+            ],
+            [
+              76.2015,
+              30.7565
+            ],
+            [
+              76.2,
+              30.7565
+            ],
+            [
+              76.2,
+              30.7578
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_022",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_023",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2015,
+              30.7578
+            ],
+            [
+              76.203,
+              30.7578
+            ],
+            [
+              76.203,
+              30.7565
+            ],
+            [
+              76.2015,
+              30.7565
+            ],
+            [
+              76.2015,
+              30.7578
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_023",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_024",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.203,
+              30.7578
+            ],
+            [
+              76.2045,
+              30.7578
+            ],
+            [
+              76.2045,
+              30.7565
+            ],
+            [
+              76.203,
+              30.7565
+            ],
+            [
+              76.203,
+              30.7578
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_024",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_025",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2045,
+              30.7578
+            ],
+            [
+              76.206,
+              30.7578
+            ],
+            [
+              76.206,
+              30.7565
+            ],
+            [
+              76.2045,
+              30.7565
+            ],
+            [
+              76.2045,
+              30.7578
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_025",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_026",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.206,
+              30.7578
+            ],
+            [
+              76.2075,
+              30.7578
+            ],
+            [
+              76.2075,
+              30.7565
+            ],
+            [
+              76.206,
+              30.7565
+            ],
+            [
+              76.206,
+              30.7578
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_026",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_027",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2075,
+              30.7578
+            ],
+            [
+              76.209,
+              30.7578
+            ],
+            [
+              76.209,
+              30.7565
+            ],
+            [
+              76.2075,
+              30.7565
+            ],
+            [
+              76.2075,
+              30.7578
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_027",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_028",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.209,
+              30.7578
+            ],
+            [
+              76.2105,
+              30.7578
+            ],
+            [
+              76.2105,
+              30.7565
+            ],
+            [
+              76.209,
+              30.7565
+            ],
+            [
+              76.209,
+              30.7578
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_028",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_029",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1895,
+              30.7565
+            ],
+            [
+              76.191,
+              30.7565
+            ],
+            [
+              76.191,
+              30.7552
+            ],
+            [
+              76.1895,
+              30.7552
+            ],
+            [
+              76.1895,
+              30.7565
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_029",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_030",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.191,
+              30.7565
+            ],
+            [
+              76.1925,
+              30.7565
+            ],
+            [
+              76.1925,
+              30.7552
+            ],
+            [
+              76.191,
+              30.7552
+            ],
+            [
+              76.191,
+              30.7565
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_030",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_031",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1925,
+              30.7565
+            ],
+            [
+              76.194,
+              30.7565
+            ],
+            [
+              76.194,
+              30.7552
+            ],
+            [
+              76.1925,
+              30.7552
+            ],
+            [
+              76.1925,
+              30.7565
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_031",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_032",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.194,
+              30.7565
+            ],
+            [
+              76.1955,
+              30.7565
+            ],
+            [
+              76.1955,
+              30.7552
+            ],
+            [
+              76.194,
+              30.7552
+            ],
+            [
+              76.194,
+              30.7565
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_032",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_033",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1955,
+              30.7565
+            ],
+            [
+              76.197,
+              30.7565
+            ],
+            [
+              76.197,
+              30.7552
+            ],
+            [
+              76.1955,
+              30.7552
+            ],
+            [
+              76.1955,
+              30.7565
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_033",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_034",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.197,
+              30.7565
+            ],
+            [
+              76.1985,
+              30.7565
+            ],
+            [
+              76.1985,
+              30.7552
+            ],
+            [
+              76.197,
+              30.7552
+            ],
+            [
+              76.197,
+              30.7565
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_034",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_035",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1985,
+              30.7565
+            ],
+            [
+              76.2,
+              30.7565
+            ],
+            [
+              76.2,
+              30.7552
+            ],
+            [
+              76.1985,
+              30.7552
+            ],
+            [
+              76.1985,
+              30.7565
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_035",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_036",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2,
+              30.7565
+            ],
+            [
+              76.2015,
+              30.7565
+            ],
+            [
+              76.2015,
+              30.7552
+            ],
+            [
+              76.2,
+              30.7552
+            ],
+            [
+              76.2,
+              30.7565
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_036",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_037",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2015,
+              30.7565
+            ],
+            [
+              76.203,
+              30.7565
+            ],
+            [
+              76.203,
+              30.7552
+            ],
+            [
+              76.2015,
+              30.7552
+            ],
+            [
+              76.2015,
+              30.7565
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_037",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_038",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.203,
+              30.7565
+            ],
+            [
+              76.2045,
+              30.7565
+            ],
+            [
+              76.2045,
+              30.7552
+            ],
+            [
+              76.203,
+              30.7552
+            ],
+            [
+              76.203,
+              30.7565
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_038",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_039",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2045,
+              30.7565
+            ],
+            [
+              76.206,
+              30.7565
+            ],
+            [
+              76.206,
+              30.7552
+            ],
+            [
+              76.2045,
+              30.7552
+            ],
+            [
+              76.2045,
+              30.7565
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_039",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_040",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.206,
+              30.7565
+            ],
+            [
+              76.2075,
+              30.7565
+            ],
+            [
+              76.2075,
+              30.7552
+            ],
+            [
+              76.206,
+              30.7552
+            ],
+            [
+              76.206,
+              30.7565
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_040",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_041",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2075,
+              30.7565
+            ],
+            [
+              76.209,
+              30.7565
+            ],
+            [
+              76.209,
+              30.7552
+            ],
+            [
+              76.2075,
+              30.7552
+            ],
+            [
+              76.2075,
+              30.7565
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_041",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_042",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.209,
+              30.7565
+            ],
+            [
+              76.2105,
+              30.7565
+            ],
+            [
+              76.2105,
+              30.7552
+            ],
+            [
+              76.209,
+              30.7552
+            ],
+            [
+              76.209,
+              30.7565
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_042",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_043",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1895,
+              30.7552
+            ],
+            [
+              76.191,
+              30.7552
+            ],
+            [
+              76.191,
+              30.7539
+            ],
+            [
+              76.1895,
+              30.7539
+            ],
+            [
+              76.1895,
+              30.7552
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_043",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_044",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.191,
+              30.7552
+            ],
+            [
+              76.1925,
+              30.7552
+            ],
+            [
+              76.1925,
+              30.7539
+            ],
+            [
+              76.191,
+              30.7539
+            ],
+            [
+              76.191,
+              30.7552
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_044",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_045",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1925,
+              30.7552
+            ],
+            [
+              76.194,
+              30.7552
+            ],
+            [
+              76.194,
+              30.7539
+            ],
+            [
+              76.1925,
+              30.7539
+            ],
+            [
+              76.1925,
+              30.7552
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_045",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_046",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.194,
+              30.7552
+            ],
+            [
+              76.1955,
+              30.7552
+            ],
+            [
+              76.1955,
+              30.7539
+            ],
+            [
+              76.194,
+              30.7539
+            ],
+            [
+              76.194,
+              30.7552
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_046",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_047",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1955,
+              30.7552
+            ],
+            [
+              76.197,
+              30.7552
+            ],
+            [
+              76.197,
+              30.7539
+            ],
+            [
+              76.1955,
+              30.7539
+            ],
+            [
+              76.1955,
+              30.7552
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_047",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_048",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.197,
+              30.7552
+            ],
+            [
+              76.1985,
+              30.7552
+            ],
+            [
+              76.1985,
+              30.7539
+            ],
+            [
+              76.197,
+              30.7539
+            ],
+            [
+              76.197,
+              30.7552
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_048",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_049",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1985,
+              30.7552
+            ],
+            [
+              76.2,
+              30.7552
+            ],
+            [
+              76.2,
+              30.7539
+            ],
+            [
+              76.1985,
+              30.7539
+            ],
+            [
+              76.1985,
+              30.7552
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_049",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_050",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2,
+              30.7552
+            ],
+            [
+              76.2015,
+              30.7552
+            ],
+            [
+              76.2015,
+              30.7539
+            ],
+            [
+              76.2,
+              30.7539
+            ],
+            [
+              76.2,
+              30.7552
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_050",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_051",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2015,
+              30.7552
+            ],
+            [
+              76.203,
+              30.7552
+            ],
+            [
+              76.203,
+              30.7539
+            ],
+            [
+              76.2015,
+              30.7539
+            ],
+            [
+              76.2015,
+              30.7552
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_051",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_052",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.203,
+              30.7552
+            ],
+            [
+              76.2045,
+              30.7552
+            ],
+            [
+              76.2045,
+              30.7539
+            ],
+            [
+              76.203,
+              30.7539
+            ],
+            [
+              76.203,
+              30.7552
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_052",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_053",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2045,
+              30.7552
+            ],
+            [
+              76.206,
+              30.7552
+            ],
+            [
+              76.206,
+              30.7539
+            ],
+            [
+              76.2045,
+              30.7539
+            ],
+            [
+              76.2045,
+              30.7552
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_053",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_054",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.206,
+              30.7552
+            ],
+            [
+              76.2075,
+              30.7552
+            ],
+            [
+              76.2075,
+              30.7539
+            ],
+            [
+              76.206,
+              30.7539
+            ],
+            [
+              76.206,
+              30.7552
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_054",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_055",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2075,
+              30.7552
+            ],
+            [
+              76.209,
+              30.7552
+            ],
+            [
+              76.209,
+              30.7539
+            ],
+            [
+              76.2075,
+              30.7539
+            ],
+            [
+              76.2075,
+              30.7552
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_055",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_056",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.209,
+              30.7552
+            ],
+            [
+              76.2105,
+              30.7552
+            ],
+            [
+              76.2105,
+              30.7539
+            ],
+            [
+              76.209,
+              30.7539
+            ],
+            [
+              76.209,
+              30.7552
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_056",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_057",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1895,
+              30.7539
+            ],
+            [
+              76.191,
+              30.7539
+            ],
+            [
+              76.191,
+              30.7526
+            ],
+            [
+              76.1895,
+              30.7526
+            ],
+            [
+              76.1895,
+              30.7539
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_057",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_058",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.191,
+              30.7539
+            ],
+            [
+              76.1925,
+              30.7539
+            ],
+            [
+              76.1925,
+              30.7526
+            ],
+            [
+              76.191,
+              30.7526
+            ],
+            [
+              76.191,
+              30.7539
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_058",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_059",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1925,
+              30.7539
+            ],
+            [
+              76.194,
+              30.7539
+            ],
+            [
+              76.194,
+              30.7526
+            ],
+            [
+              76.1925,
+              30.7526
+            ],
+            [
+              76.1925,
+              30.7539
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_059",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_060",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.194,
+              30.7539
+            ],
+            [
+              76.1955,
+              30.7539
+            ],
+            [
+              76.1955,
+              30.7526
+            ],
+            [
+              76.194,
+              30.7526
+            ],
+            [
+              76.194,
+              30.7539
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_060",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_061",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1955,
+              30.7539
+            ],
+            [
+              76.197,
+              30.7539
+            ],
+            [
+              76.197,
+              30.7526
+            ],
+            [
+              76.1955,
+              30.7526
+            ],
+            [
+              76.1955,
+              30.7539
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_061",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_062",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.197,
+              30.7539
+            ],
+            [
+              76.1985,
+              30.7539
+            ],
+            [
+              76.1985,
+              30.7526
+            ],
+            [
+              76.197,
+              30.7526
+            ],
+            [
+              76.197,
+              30.7539
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_062",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_063",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1985,
+              30.7539
+            ],
+            [
+              76.2,
+              30.7539
+            ],
+            [
+              76.2,
+              30.7526
+            ],
+            [
+              76.1985,
+              30.7526
+            ],
+            [
+              76.1985,
+              30.7539
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_063",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_064",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2,
+              30.7539
+            ],
+            [
+              76.2015,
+              30.7539
+            ],
+            [
+              76.2015,
+              30.7526
+            ],
+            [
+              76.2,
+              30.7526
+            ],
+            [
+              76.2,
+              30.7539
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_064",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_065",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2015,
+              30.7539
+            ],
+            [
+              76.203,
+              30.7539
+            ],
+            [
+              76.203,
+              30.7526
+            ],
+            [
+              76.2015,
+              30.7526
+            ],
+            [
+              76.2015,
+              30.7539
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_065",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_066",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.203,
+              30.7539
+            ],
+            [
+              76.2045,
+              30.7539
+            ],
+            [
+              76.2045,
+              30.7526
+            ],
+            [
+              76.203,
+              30.7526
+            ],
+            [
+              76.203,
+              30.7539
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_066",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_067",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2045,
+              30.7539
+            ],
+            [
+              76.206,
+              30.7539
+            ],
+            [
+              76.206,
+              30.7526
+            ],
+            [
+              76.2045,
+              30.7526
+            ],
+            [
+              76.2045,
+              30.7539
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_067",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_068",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.206,
+              30.7539
+            ],
+            [
+              76.2075,
+              30.7539
+            ],
+            [
+              76.2075,
+              30.7526
+            ],
+            [
+              76.206,
+              30.7526
+            ],
+            [
+              76.206,
+              30.7539
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_068",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_069",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2075,
+              30.7539
+            ],
+            [
+              76.209,
+              30.7539
+            ],
+            [
+              76.209,
+              30.7526
+            ],
+            [
+              76.2075,
+              30.7526
+            ],
+            [
+              76.2075,
+              30.7539
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_069",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_070",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.209,
+              30.7539
+            ],
+            [
+              76.2105,
+              30.7539
+            ],
+            [
+              76.2105,
+              30.7526
+            ],
+            [
+              76.209,
+              30.7526
+            ],
+            [
+              76.209,
+              30.7539
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_070",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_071",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1895,
+              30.7526
+            ],
+            [
+              76.191,
+              30.7526
+            ],
+            [
+              76.191,
+              30.7513
+            ],
+            [
+              76.1895,
+              30.7513
+            ],
+            [
+              76.1895,
+              30.7526
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_071",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_072",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.191,
+              30.7526
+            ],
+            [
+              76.1925,
+              30.7526
+            ],
+            [
+              76.1925,
+              30.7513
+            ],
+            [
+              76.191,
+              30.7513
+            ],
+            [
+              76.191,
+              30.7526
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_072",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_073",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1925,
+              30.7526
+            ],
+            [
+              76.194,
+              30.7526
+            ],
+            [
+              76.194,
+              30.7513
+            ],
+            [
+              76.1925,
+              30.7513
+            ],
+            [
+              76.1925,
+              30.7526
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_073",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_074",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.194,
+              30.7526
+            ],
+            [
+              76.1955,
+              30.7526
+            ],
+            [
+              76.1955,
+              30.7513
+            ],
+            [
+              76.194,
+              30.7513
+            ],
+            [
+              76.194,
+              30.7526
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_074",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_075",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1955,
+              30.7526
+            ],
+            [
+              76.197,
+              30.7526
+            ],
+            [
+              76.197,
+              30.7513
+            ],
+            [
+              76.1955,
+              30.7513
+            ],
+            [
+              76.1955,
+              30.7526
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_075",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_076",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.197,
+              30.7526
+            ],
+            [
+              76.1985,
+              30.7526
+            ],
+            [
+              76.1985,
+              30.7513
+            ],
+            [
+              76.197,
+              30.7513
+            ],
+            [
+              76.197,
+              30.7526
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_076",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "Copper Octanoate Bio-Protectant",
+        "target_rate_l_per_acre": 1.2,
+        "target_rate_l_per_ha": 2.97,
+        "total_zone_volume_liters": 6.12,
+        "tier": "Tier 2: Protective Buffer",
+        "color": "#f59e0b"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_077",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1985,
+              30.7526
+            ],
+            [
+              76.2,
+              30.7526
+            ],
+            [
+              76.2,
+              30.7513
+            ],
+            [
+              76.1985,
+              30.7513
+            ],
+            [
+              76.1985,
+              30.7526
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_077",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "Bio-Fungicide Curative (Trichoderma / Bacillus)",
+        "target_rate_l_per_acre": 3.5,
+        "target_rate_l_per_ha": 8.65,
+        "total_zone_volume_liters": 17.85,
+        "tier": "Tier 3: Critical Hotspot",
+        "color": "#ef4444"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_078",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2,
+              30.7526
+            ],
+            [
+              76.2015,
+              30.7526
+            ],
+            [
+              76.2015,
+              30.7513
+            ],
+            [
+              76.2,
+              30.7513
+            ],
+            [
+              76.2,
+              30.7526
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_078",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "Bio-Fungicide Curative (Trichoderma / Bacillus)",
+        "target_rate_l_per_acre": 3.5,
+        "target_rate_l_per_ha": 8.65,
+        "total_zone_volume_liters": 17.85,
+        "tier": "Tier 3: Critical Hotspot",
+        "color": "#ef4444"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_079",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2015,
+              30.7526
+            ],
+            [
+              76.203,
+              30.7526
+            ],
+            [
+              76.203,
+              30.7513
+            ],
+            [
+              76.2015,
+              30.7513
+            ],
+            [
+              76.2015,
+              30.7526
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_079",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "Copper Octanoate Bio-Protectant",
+        "target_rate_l_per_acre": 1.2,
+        "target_rate_l_per_ha": 2.97,
+        "total_zone_volume_liters": 6.12,
+        "tier": "Tier 2: Protective Buffer",
+        "color": "#f59e0b"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_080",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.203,
+              30.7526
+            ],
+            [
+              76.2045,
+              30.7526
+            ],
+            [
+              76.2045,
+              30.7513
+            ],
+            [
+              76.203,
+              30.7513
+            ],
+            [
+              76.203,
+              30.7526
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_080",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_081",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2045,
+              30.7526
+            ],
+            [
+              76.206,
+              30.7526
+            ],
+            [
+              76.206,
+              30.7513
+            ],
+            [
+              76.2045,
+              30.7513
+            ],
+            [
+              76.2045,
+              30.7526
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_081",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_082",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.206,
+              30.7526
+            ],
+            [
+              76.2075,
+              30.7526
+            ],
+            [
+              76.2075,
+              30.7513
+            ],
+            [
+              76.206,
+              30.7513
+            ],
+            [
+              76.206,
+              30.7526
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_082",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_083",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2075,
+              30.7526
+            ],
+            [
+              76.209,
+              30.7526
+            ],
+            [
+              76.209,
+              30.7513
+            ],
+            [
+              76.2075,
+              30.7513
+            ],
+            [
+              76.2075,
+              30.7526
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_083",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_084",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.209,
+              30.7526
+            ],
+            [
+              76.2105,
+              30.7526
+            ],
+            [
+              76.2105,
+              30.7513
+            ],
+            [
+              76.209,
+              30.7513
+            ],
+            [
+              76.209,
+              30.7526
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_084",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_085",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1895,
+              30.7513
+            ],
+            [
+              76.191,
+              30.7513
+            ],
+            [
+              76.191,
+              30.75
+            ],
+            [
+              76.1895,
+              30.75
+            ],
+            [
+              76.1895,
+              30.7513
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_085",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_086",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.191,
+              30.7513
+            ],
+            [
+              76.1925,
+              30.7513
+            ],
+            [
+              76.1925,
+              30.75
+            ],
+            [
+              76.191,
+              30.75
+            ],
+            [
+              76.191,
+              30.7513
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_086",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_087",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1925,
+              30.7513
+            ],
+            [
+              76.194,
+              30.7513
+            ],
+            [
+              76.194,
+              30.75
+            ],
+            [
+              76.1925,
+              30.75
+            ],
+            [
+              76.1925,
+              30.7513
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_087",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_088",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.194,
+              30.7513
+            ],
+            [
+              76.1955,
+              30.7513
+            ],
+            [
+              76.1955,
+              30.75
+            ],
+            [
+              76.194,
+              30.75
+            ],
+            [
+              76.194,
+              30.7513
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_088",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_089",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1955,
+              30.7513
+            ],
+            [
+              76.197,
+              30.7513
+            ],
+            [
+              76.197,
+              30.75
+            ],
+            [
+              76.1955,
+              30.75
+            ],
+            [
+              76.1955,
+              30.7513
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_089",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_090",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.197,
+              30.7513
+            ],
+            [
+              76.1985,
+              30.7513
+            ],
+            [
+              76.1985,
+              30.75
+            ],
+            [
+              76.197,
+              30.75
+            ],
+            [
+              76.197,
+              30.7513
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_090",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "Bio-Fungicide Curative (Trichoderma / Bacillus)",
+        "target_rate_l_per_acre": 3.5,
+        "target_rate_l_per_ha": 8.65,
+        "total_zone_volume_liters": 17.85,
+        "tier": "Tier 3: Critical Hotspot",
+        "color": "#ef4444"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_091",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1985,
+              30.7513
+            ],
+            [
+              76.2,
+              30.7513
+            ],
+            [
+              76.2,
+              30.75
+            ],
+            [
+              76.1985,
+              30.75
+            ],
+            [
+              76.1985,
+              30.7513
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_091",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "Bio-Fungicide Curative (Trichoderma / Bacillus)",
+        "target_rate_l_per_acre": 3.5,
+        "target_rate_l_per_ha": 8.65,
+        "total_zone_volume_liters": 17.85,
+        "tier": "Tier 3: Critical Hotspot",
+        "color": "#ef4444"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_092",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2,
+              30.7513
+            ],
+            [
+              76.2015,
+              30.7513
+            ],
+            [
+              76.2015,
+              30.75
+            ],
+            [
+              76.2,
+              30.75
+            ],
+            [
+              76.2,
+              30.7513
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_092",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "Bio-Fungicide Curative (Trichoderma / Bacillus)",
+        "target_rate_l_per_acre": 3.5,
+        "target_rate_l_per_ha": 8.65,
+        "total_zone_volume_liters": 17.85,
+        "tier": "Tier 3: Critical Hotspot",
+        "color": "#ef4444"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_093",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2015,
+              30.7513
+            ],
+            [
+              76.203,
+              30.7513
+            ],
+            [
+              76.203,
+              30.75
+            ],
+            [
+              76.2015,
+              30.75
+            ],
+            [
+              76.2015,
+              30.7513
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_093",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "Bio-Fungicide Curative (Trichoderma / Bacillus)",
+        "target_rate_l_per_acre": 3.5,
+        "target_rate_l_per_ha": 8.65,
+        "total_zone_volume_liters": 17.85,
+        "tier": "Tier 3: Critical Hotspot",
+        "color": "#ef4444"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_094",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.203,
+              30.7513
+            ],
+            [
+              76.2045,
+              30.7513
+            ],
+            [
+              76.2045,
+              30.75
+            ],
+            [
+              76.203,
+              30.75
+            ],
+            [
+              76.203,
+              30.7513
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_094",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "Copper Octanoate Bio-Protectant",
+        "target_rate_l_per_acre": 1.2,
+        "target_rate_l_per_ha": 2.97,
+        "total_zone_volume_liters": 6.12,
+        "tier": "Tier 2: Protective Buffer",
+        "color": "#f59e0b"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_095",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2045,
+              30.7513
+            ],
+            [
+              76.206,
+              30.7513
+            ],
+            [
+              76.206,
+              30.75
+            ],
+            [
+              76.2045,
+              30.75
+            ],
+            [
+              76.2045,
+              30.7513
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_095",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_096",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.206,
+              30.7513
+            ],
+            [
+              76.2075,
+              30.7513
+            ],
+            [
+              76.2075,
+              30.75
+            ],
+            [
+              76.206,
+              30.75
+            ],
+            [
+              76.206,
+              30.7513
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_096",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_097",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2075,
+              30.7513
+            ],
+            [
+              76.209,
+              30.7513
+            ],
+            [
+              76.209,
+              30.75
+            ],
+            [
+              76.2075,
+              30.75
+            ],
+            [
+              76.2075,
+              30.7513
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_097",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_098",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.209,
+              30.7513
+            ],
+            [
+              76.2105,
+              30.7513
+            ],
+            [
+              76.2105,
+              30.75
+            ],
+            [
+              76.209,
+              30.75
+            ],
+            [
+              76.209,
+              30.7513
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_098",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_099",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1895,
+              30.75
+            ],
+            [
+              76.191,
+              30.75
+            ],
+            [
+              76.191,
+              30.7487
+            ],
+            [
+              76.1895,
+              30.7487
+            ],
+            [
+              76.1895,
+              30.75
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_099",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_100",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.191,
+              30.75
+            ],
+            [
+              76.1925,
+              30.75
+            ],
+            [
+              76.1925,
+              30.7487
+            ],
+            [
+              76.191,
+              30.7487
+            ],
+            [
+              76.191,
+              30.75
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_100",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_101",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1925,
+              30.75
+            ],
+            [
+              76.194,
+              30.75
+            ],
+            [
+              76.194,
+              30.7487
+            ],
+            [
+              76.1925,
+              30.7487
+            ],
+            [
+              76.1925,
+              30.75
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_101",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_102",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.194,
+              30.75
+            ],
+            [
+              76.1955,
+              30.75
+            ],
+            [
+              76.1955,
+              30.7487
+            ],
+            [
+              76.194,
+              30.7487
+            ],
+            [
+              76.194,
+              30.75
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_102",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_103",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1955,
+              30.75
+            ],
+            [
+              76.197,
+              30.75
+            ],
+            [
+              76.197,
+              30.7487
+            ],
+            [
+              76.1955,
+              30.7487
+            ],
+            [
+              76.1955,
+              30.75
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_103",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_104",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.197,
+              30.75
+            ],
+            [
+              76.1985,
+              30.75
+            ],
+            [
+              76.1985,
+              30.7487
+            ],
+            [
+              76.197,
+              30.7487
+            ],
+            [
+              76.197,
+              30.75
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_104",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "Bio-Fungicide Curative (Trichoderma / Bacillus)",
+        "target_rate_l_per_acre": 3.5,
+        "target_rate_l_per_ha": 8.65,
+        "total_zone_volume_liters": 17.85,
+        "tier": "Tier 3: Critical Hotspot",
+        "color": "#ef4444"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_105",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1985,
+              30.75
+            ],
+            [
+              76.2,
+              30.75
+            ],
+            [
+              76.2,
+              30.7487
+            ],
+            [
+              76.1985,
+              30.7487
+            ],
+            [
+              76.1985,
+              30.75
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_105",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "Bio-Fungicide Curative (Trichoderma / Bacillus)",
+        "target_rate_l_per_acre": 3.5,
+        "target_rate_l_per_ha": 8.65,
+        "total_zone_volume_liters": 17.85,
+        "tier": "Tier 3: Critical Hotspot",
+        "color": "#ef4444"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_106",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2,
+              30.75
+            ],
+            [
+              76.2015,
+              30.75
+            ],
+            [
+              76.2015,
+              30.7487
+            ],
+            [
+              76.2,
+              30.7487
+            ],
+            [
+              76.2,
+              30.75
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_106",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "Bio-Fungicide Curative (Trichoderma / Bacillus)",
+        "target_rate_l_per_acre": 3.5,
+        "target_rate_l_per_ha": 8.65,
+        "total_zone_volume_liters": 17.85,
+        "tier": "Tier 3: Critical Hotspot",
+        "color": "#ef4444"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_107",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2015,
+              30.75
+            ],
+            [
+              76.203,
+              30.75
+            ],
+            [
+              76.203,
+              30.7487
+            ],
+            [
+              76.2015,
+              30.7487
+            ],
+            [
+              76.2015,
+              30.75
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_107",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "Bio-Fungicide Curative (Trichoderma / Bacillus)",
+        "target_rate_l_per_acre": 3.5,
+        "target_rate_l_per_ha": 8.65,
+        "total_zone_volume_liters": 17.85,
+        "tier": "Tier 3: Critical Hotspot",
+        "color": "#ef4444"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_108",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.203,
+              30.75
+            ],
+            [
+              76.2045,
+              30.75
+            ],
+            [
+              76.2045,
+              30.7487
+            ],
+            [
+              76.203,
+              30.7487
+            ],
+            [
+              76.203,
+              30.75
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_108",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "Copper Octanoate Bio-Protectant",
+        "target_rate_l_per_acre": 1.2,
+        "target_rate_l_per_ha": 2.97,
+        "total_zone_volume_liters": 6.12,
+        "tier": "Tier 2: Protective Buffer",
+        "color": "#f59e0b"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_109",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2045,
+              30.75
+            ],
+            [
+              76.206,
+              30.75
+            ],
+            [
+              76.206,
+              30.7487
+            ],
+            [
+              76.2045,
+              30.7487
+            ],
+            [
+              76.2045,
+              30.75
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_109",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_110",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.206,
+              30.75
+            ],
+            [
+              76.2075,
+              30.75
+            ],
+            [
+              76.2075,
+              30.7487
+            ],
+            [
+              76.206,
+              30.7487
+            ],
+            [
+              76.206,
+              30.75
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_110",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_111",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2075,
+              30.75
+            ],
+            [
+              76.209,
+              30.75
+            ],
+            [
+              76.209,
+              30.7487
+            ],
+            [
+              76.2075,
+              30.7487
+            ],
+            [
+              76.2075,
+              30.75
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_111",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_112",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.209,
+              30.75
+            ],
+            [
+              76.2105,
+              30.75
+            ],
+            [
+              76.2105,
+              30.7487
+            ],
+            [
+              76.209,
+              30.7487
+            ],
+            [
+              76.209,
+              30.75
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_112",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_113",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1895,
+              30.7487
+            ],
+            [
+              76.191,
+              30.7487
+            ],
+            [
+              76.191,
+              30.7474
+            ],
+            [
+              76.1895,
+              30.7474
+            ],
+            [
+              76.1895,
+              30.7487
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_113",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_114",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.191,
+              30.7487
+            ],
+            [
+              76.1925,
+              30.7487
+            ],
+            [
+              76.1925,
+              30.7474
+            ],
+            [
+              76.191,
+              30.7474
+            ],
+            [
+              76.191,
+              30.7487
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_114",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_115",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1925,
+              30.7487
+            ],
+            [
+              76.194,
+              30.7487
+            ],
+            [
+              76.194,
+              30.7474
+            ],
+            [
+              76.1925,
+              30.7474
+            ],
+            [
+              76.1925,
+              30.7487
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_115",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_116",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.194,
+              30.7487
+            ],
+            [
+              76.1955,
+              30.7487
+            ],
+            [
+              76.1955,
+              30.7474
+            ],
+            [
+              76.194,
+              30.7474
+            ],
+            [
+              76.194,
+              30.7487
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_116",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_117",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1955,
+              30.7487
+            ],
+            [
+              76.197,
+              30.7487
+            ],
+            [
+              76.197,
+              30.7474
+            ],
+            [
+              76.1955,
+              30.7474
+            ],
+            [
+              76.1955,
+              30.7487
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_117",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_118",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.197,
+              30.7487
+            ],
+            [
+              76.1985,
+              30.7487
+            ],
+            [
+              76.1985,
+              30.7474
+            ],
+            [
+              76.197,
+              30.7474
+            ],
+            [
+              76.197,
+              30.7487
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_118",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "Copper Octanoate Bio-Protectant",
+        "target_rate_l_per_acre": 1.2,
+        "target_rate_l_per_ha": 2.97,
+        "total_zone_volume_liters": 6.12,
+        "tier": "Tier 2: Protective Buffer",
+        "color": "#f59e0b"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_119",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1985,
+              30.7487
+            ],
+            [
+              76.2,
+              30.7487
+            ],
+            [
+              76.2,
+              30.7474
+            ],
+            [
+              76.1985,
+              30.7474
+            ],
+            [
+              76.1985,
+              30.7487
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_119",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "Bio-Fungicide Curative (Trichoderma / Bacillus)",
+        "target_rate_l_per_acre": 3.5,
+        "target_rate_l_per_ha": 8.65,
+        "total_zone_volume_liters": 17.85,
+        "tier": "Tier 3: Critical Hotspot",
+        "color": "#ef4444"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_120",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2,
+              30.7487
+            ],
+            [
+              76.2015,
+              30.7487
+            ],
+            [
+              76.2015,
+              30.7474
+            ],
+            [
+              76.2,
+              30.7474
+            ],
+            [
+              76.2,
+              30.7487
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_120",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "Bio-Fungicide Curative (Trichoderma / Bacillus)",
+        "target_rate_l_per_acre": 3.5,
+        "target_rate_l_per_ha": 8.65,
+        "total_zone_volume_liters": 17.85,
+        "tier": "Tier 3: Critical Hotspot",
+        "color": "#ef4444"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_121",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2015,
+              30.7487
+            ],
+            [
+              76.203,
+              30.7487
+            ],
+            [
+              76.203,
+              30.7474
+            ],
+            [
+              76.2015,
+              30.7474
+            ],
+            [
+              76.2015,
+              30.7487
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_121",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "Copper Octanoate Bio-Protectant",
+        "target_rate_l_per_acre": 1.2,
+        "target_rate_l_per_ha": 2.97,
+        "total_zone_volume_liters": 6.12,
+        "tier": "Tier 2: Protective Buffer",
+        "color": "#f59e0b"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_122",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.203,
+              30.7487
+            ],
+            [
+              76.2045,
+              30.7487
+            ],
+            [
+              76.2045,
+              30.7474
+            ],
+            [
+              76.203,
+              30.7474
+            ],
+            [
+              76.203,
+              30.7487
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_122",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_123",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2045,
+              30.7487
+            ],
+            [
+              76.206,
+              30.7487
+            ],
+            [
+              76.206,
+              30.7474
+            ],
+            [
+              76.2045,
+              30.7474
+            ],
+            [
+              76.2045,
+              30.7487
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_123",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_124",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.206,
+              30.7487
+            ],
+            [
+              76.2075,
+              30.7487
+            ],
+            [
+              76.2075,
+              30.7474
+            ],
+            [
+              76.206,
+              30.7474
+            ],
+            [
+              76.206,
+              30.7487
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_124",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_125",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2075,
+              30.7487
+            ],
+            [
+              76.209,
+              30.7487
+            ],
+            [
+              76.209,
+              30.7474
+            ],
+            [
+              76.2075,
+              30.7474
+            ],
+            [
+              76.2075,
+              30.7487
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_125",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_126",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.209,
+              30.7487
+            ],
+            [
+              76.2105,
+              30.7487
+            ],
+            [
+              76.2105,
+              30.7474
+            ],
+            [
+              76.209,
+              30.7474
+            ],
+            [
+              76.209,
+              30.7487
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_126",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_127",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1895,
+              30.7474
+            ],
+            [
+              76.191,
+              30.7474
+            ],
+            [
+              76.191,
+              30.7461
+            ],
+            [
+              76.1895,
+              30.7461
+            ],
+            [
+              76.1895,
+              30.7474
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_127",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_128",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.191,
+              30.7474
+            ],
+            [
+              76.1925,
+              30.7474
+            ],
+            [
+              76.1925,
+              30.7461
+            ],
+            [
+              76.191,
+              30.7461
+            ],
+            [
+              76.191,
+              30.7474
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_128",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_129",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1925,
+              30.7474
+            ],
+            [
+              76.194,
+              30.7474
+            ],
+            [
+              76.194,
+              30.7461
+            ],
+            [
+              76.1925,
+              30.7461
+            ],
+            [
+              76.1925,
+              30.7474
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_129",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_130",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.194,
+              30.7474
+            ],
+            [
+              76.1955,
+              30.7474
+            ],
+            [
+              76.1955,
+              30.7461
+            ],
+            [
+              76.194,
+              30.7461
+            ],
+            [
+              76.194,
+              30.7474
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_130",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_131",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1955,
+              30.7474
+            ],
+            [
+              76.197,
+              30.7474
+            ],
+            [
+              76.197,
+              30.7461
+            ],
+            [
+              76.1955,
+              30.7461
+            ],
+            [
+              76.1955,
+              30.7474
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_131",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_132",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.197,
+              30.7474
+            ],
+            [
+              76.1985,
+              30.7474
+            ],
+            [
+              76.1985,
+              30.7461
+            ],
+            [
+              76.197,
+              30.7461
+            ],
+            [
+              76.197,
+              30.7474
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_132",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_133",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1985,
+              30.7474
+            ],
+            [
+              76.2,
+              30.7474
+            ],
+            [
+              76.2,
+              30.7461
+            ],
+            [
+              76.1985,
+              30.7461
+            ],
+            [
+              76.1985,
+              30.7474
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_133",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "Copper Octanoate Bio-Protectant",
+        "target_rate_l_per_acre": 1.2,
+        "target_rate_l_per_ha": 2.97,
+        "total_zone_volume_liters": 6.12,
+        "tier": "Tier 2: Protective Buffer",
+        "color": "#f59e0b"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_134",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2,
+              30.7474
+            ],
+            [
+              76.2015,
+              30.7474
+            ],
+            [
+              76.2015,
+              30.7461
+            ],
+            [
+              76.2,
+              30.7461
+            ],
+            [
+              76.2,
+              30.7474
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_134",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "Copper Octanoate Bio-Protectant",
+        "target_rate_l_per_acre": 1.2,
+        "target_rate_l_per_ha": 2.97,
+        "total_zone_volume_liters": 6.12,
+        "tier": "Tier 2: Protective Buffer",
+        "color": "#f59e0b"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_135",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2015,
+              30.7474
+            ],
+            [
+              76.203,
+              30.7474
+            ],
+            [
+              76.203,
+              30.7461
+            ],
+            [
+              76.2015,
+              30.7461
+            ],
+            [
+              76.2015,
+              30.7474
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_135",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_136",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.203,
+              30.7474
+            ],
+            [
+              76.2045,
+              30.7474
+            ],
+            [
+              76.2045,
+              30.7461
+            ],
+            [
+              76.203,
+              30.7461
+            ],
+            [
+              76.203,
+              30.7474
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_136",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_137",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2045,
+              30.7474
+            ],
+            [
+              76.206,
+              30.7474
+            ],
+            [
+              76.206,
+              30.7461
+            ],
+            [
+              76.2045,
+              30.7461
+            ],
+            [
+              76.2045,
+              30.7474
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_137",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_138",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.206,
+              30.7474
+            ],
+            [
+              76.2075,
+              30.7474
+            ],
+            [
+              76.2075,
+              30.7461
+            ],
+            [
+              76.206,
+              30.7461
+            ],
+            [
+              76.206,
+              30.7474
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_138",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_139",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2075,
+              30.7474
+            ],
+            [
+              76.209,
+              30.7474
+            ],
+            [
+              76.209,
+              30.7461
+            ],
+            [
+              76.2075,
+              30.7461
+            ],
+            [
+              76.2075,
+              30.7474
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_139",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_140",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.209,
+              30.7474
+            ],
+            [
+              76.2105,
+              30.7474
+            ],
+            [
+              76.2105,
+              30.7461
+            ],
+            [
+              76.209,
+              30.7461
+            ],
+            [
+              76.209,
+              30.7474
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_140",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_141",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1895,
+              30.7461
+            ],
+            [
+              76.191,
+              30.7461
+            ],
+            [
+              76.191,
+              30.7448
+            ],
+            [
+              76.1895,
+              30.7448
+            ],
+            [
+              76.1895,
+              30.7461
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_141",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_142",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.191,
+              30.7461
+            ],
+            [
+              76.1925,
+              30.7461
+            ],
+            [
+              76.1925,
+              30.7448
+            ],
+            [
+              76.191,
+              30.7448
+            ],
+            [
+              76.191,
+              30.7461
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_142",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_143",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1925,
+              30.7461
+            ],
+            [
+              76.194,
+              30.7461
+            ],
+            [
+              76.194,
+              30.7448
+            ],
+            [
+              76.1925,
+              30.7448
+            ],
+            [
+              76.1925,
+              30.7461
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_143",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_144",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.194,
+              30.7461
+            ],
+            [
+              76.1955,
+              30.7461
+            ],
+            [
+              76.1955,
+              30.7448
+            ],
+            [
+              76.194,
+              30.7448
+            ],
+            [
+              76.194,
+              30.7461
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_144",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_145",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1955,
+              30.7461
+            ],
+            [
+              76.197,
+              30.7461
+            ],
+            [
+              76.197,
+              30.7448
+            ],
+            [
+              76.1955,
+              30.7448
+            ],
+            [
+              76.1955,
+              30.7461
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_145",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_146",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.197,
+              30.7461
+            ],
+            [
+              76.1985,
+              30.7461
+            ],
+            [
+              76.1985,
+              30.7448
+            ],
+            [
+              76.197,
+              30.7448
+            ],
+            [
+              76.197,
+              30.7461
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_146",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_147",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1985,
+              30.7461
+            ],
+            [
+              76.2,
+              30.7461
+            ],
+            [
+              76.2,
+              30.7448
+            ],
+            [
+              76.1985,
+              30.7448
+            ],
+            [
+              76.1985,
+              30.7461
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_147",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_148",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2,
+              30.7461
+            ],
+            [
+              76.2015,
+              30.7461
+            ],
+            [
+              76.2015,
+              30.7448
+            ],
+            [
+              76.2,
+              30.7448
+            ],
+            [
+              76.2,
+              30.7461
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_148",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_149",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2015,
+              30.7461
+            ],
+            [
+              76.203,
+              30.7461
+            ],
+            [
+              76.203,
+              30.7448
+            ],
+            [
+              76.2015,
+              30.7448
+            ],
+            [
+              76.2015,
+              30.7461
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_149",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_150",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.203,
+              30.7461
+            ],
+            [
+              76.2045,
+              30.7461
+            ],
+            [
+              76.2045,
+              30.7448
+            ],
+            [
+              76.203,
+              30.7448
+            ],
+            [
+              76.203,
+              30.7461
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_150",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_151",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2045,
+              30.7461
+            ],
+            [
+              76.206,
+              30.7461
+            ],
+            [
+              76.206,
+              30.7448
+            ],
+            [
+              76.2045,
+              30.7448
+            ],
+            [
+              76.2045,
+              30.7461
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_151",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_152",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.206,
+              30.7461
+            ],
+            [
+              76.2075,
+              30.7461
+            ],
+            [
+              76.2075,
+              30.7448
+            ],
+            [
+              76.206,
+              30.7448
+            ],
+            [
+              76.206,
+              30.7461
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_152",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_153",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2075,
+              30.7461
+            ],
+            [
+              76.209,
+              30.7461
+            ],
+            [
+              76.209,
+              30.7448
+            ],
+            [
+              76.2075,
+              30.7448
+            ],
+            [
+              76.2075,
+              30.7461
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_153",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_154",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.209,
+              30.7461
+            ],
+            [
+              76.2105,
+              30.7461
+            ],
+            [
+              76.2105,
+              30.7448
+            ],
+            [
+              76.209,
+              30.7448
+            ],
+            [
+              76.209,
+              30.7461
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_154",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_155",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1895,
+              30.7448
+            ],
+            [
+              76.191,
+              30.7448
+            ],
+            [
+              76.191,
+              30.7435
+            ],
+            [
+              76.1895,
+              30.7435
+            ],
+            [
+              76.1895,
+              30.7448
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_155",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_156",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.191,
+              30.7448
+            ],
+            [
+              76.1925,
+              30.7448
+            ],
+            [
+              76.1925,
+              30.7435
+            ],
+            [
+              76.191,
+              30.7435
+            ],
+            [
+              76.191,
+              30.7448
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_156",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_157",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1925,
+              30.7448
+            ],
+            [
+              76.194,
+              30.7448
+            ],
+            [
+              76.194,
+              30.7435
+            ],
+            [
+              76.1925,
+              30.7435
+            ],
+            [
+              76.1925,
+              30.7448
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_157",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_158",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.194,
+              30.7448
+            ],
+            [
+              76.1955,
+              30.7448
+            ],
+            [
+              76.1955,
+              30.7435
+            ],
+            [
+              76.194,
+              30.7435
+            ],
+            [
+              76.194,
+              30.7448
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_158",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_159",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1955,
+              30.7448
+            ],
+            [
+              76.197,
+              30.7448
+            ],
+            [
+              76.197,
+              30.7435
+            ],
+            [
+              76.1955,
+              30.7435
+            ],
+            [
+              76.1955,
+              30.7448
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_159",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_160",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.197,
+              30.7448
+            ],
+            [
+              76.1985,
+              30.7448
+            ],
+            [
+              76.1985,
+              30.7435
+            ],
+            [
+              76.197,
+              30.7435
+            ],
+            [
+              76.197,
+              30.7448
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_160",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_161",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1985,
+              30.7448
+            ],
+            [
+              76.2,
+              30.7448
+            ],
+            [
+              76.2,
+              30.7435
+            ],
+            [
+              76.1985,
+              30.7435
+            ],
+            [
+              76.1985,
+              30.7448
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_161",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_162",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2,
+              30.7448
+            ],
+            [
+              76.2015,
+              30.7448
+            ],
+            [
+              76.2015,
+              30.7435
+            ],
+            [
+              76.2,
+              30.7435
+            ],
+            [
+              76.2,
+              30.7448
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_162",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_163",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2015,
+              30.7448
+            ],
+            [
+              76.203,
+              30.7448
+            ],
+            [
+              76.203,
+              30.7435
+            ],
+            [
+              76.2015,
+              30.7435
+            ],
+            [
+              76.2015,
+              30.7448
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_163",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_164",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.203,
+              30.7448
+            ],
+            [
+              76.2045,
+              30.7448
+            ],
+            [
+              76.2045,
+              30.7435
+            ],
+            [
+              76.203,
+              30.7435
+            ],
+            [
+              76.203,
+              30.7448
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_164",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_165",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2045,
+              30.7448
+            ],
+            [
+              76.206,
+              30.7448
+            ],
+            [
+              76.206,
+              30.7435
+            ],
+            [
+              76.2045,
+              30.7435
+            ],
+            [
+              76.2045,
+              30.7448
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_165",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_166",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.206,
+              30.7448
+            ],
+            [
+              76.2075,
+              30.7448
+            ],
+            [
+              76.2075,
+              30.7435
+            ],
+            [
+              76.206,
+              30.7435
+            ],
+            [
+              76.206,
+              30.7448
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_166",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_167",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2075,
+              30.7448
+            ],
+            [
+              76.209,
+              30.7448
+            ],
+            [
+              76.209,
+              30.7435
+            ],
+            [
+              76.2075,
+              30.7435
+            ],
+            [
+              76.2075,
+              30.7448
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_167",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_168",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.209,
+              30.7448
+            ],
+            [
+              76.2105,
+              30.7448
+            ],
+            [
+              76.2105,
+              30.7435
+            ],
+            [
+              76.209,
+              30.7435
+            ],
+            [
+              76.209,
+              30.7448
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_168",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_169",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1895,
+              30.7435
+            ],
+            [
+              76.191,
+              30.7435
+            ],
+            [
+              76.191,
+              30.7422
+            ],
+            [
+              76.1895,
+              30.7422
+            ],
+            [
+              76.1895,
+              30.7435
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_169",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_170",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.191,
+              30.7435
+            ],
+            [
+              76.1925,
+              30.7435
+            ],
+            [
+              76.1925,
+              30.7422
+            ],
+            [
+              76.191,
+              30.7422
+            ],
+            [
+              76.191,
+              30.7435
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_170",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_171",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1925,
+              30.7435
+            ],
+            [
+              76.194,
+              30.7435
+            ],
+            [
+              76.194,
+              30.7422
+            ],
+            [
+              76.1925,
+              30.7422
+            ],
+            [
+              76.1925,
+              30.7435
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_171",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_172",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.194,
+              30.7435
+            ],
+            [
+              76.1955,
+              30.7435
+            ],
+            [
+              76.1955,
+              30.7422
+            ],
+            [
+              76.194,
+              30.7422
+            ],
+            [
+              76.194,
+              30.7435
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_172",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_173",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1955,
+              30.7435
+            ],
+            [
+              76.197,
+              30.7435
+            ],
+            [
+              76.197,
+              30.7422
+            ],
+            [
+              76.1955,
+              30.7422
+            ],
+            [
+              76.1955,
+              30.7435
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_173",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_174",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.197,
+              30.7435
+            ],
+            [
+              76.1985,
+              30.7435
+            ],
+            [
+              76.1985,
+              30.7422
+            ],
+            [
+              76.197,
+              30.7422
+            ],
+            [
+              76.197,
+              30.7435
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_174",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_175",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1985,
+              30.7435
+            ],
+            [
+              76.2,
+              30.7435
+            ],
+            [
+              76.2,
+              30.7422
+            ],
+            [
+              76.1985,
+              30.7422
+            ],
+            [
+              76.1985,
+              30.7435
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_175",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_176",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2,
+              30.7435
+            ],
+            [
+              76.2015,
+              30.7435
+            ],
+            [
+              76.2015,
+              30.7422
+            ],
+            [
+              76.2,
+              30.7422
+            ],
+            [
+              76.2,
+              30.7435
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_176",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_177",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2015,
+              30.7435
+            ],
+            [
+              76.203,
+              30.7435
+            ],
+            [
+              76.203,
+              30.7422
+            ],
+            [
+              76.2015,
+              30.7422
+            ],
+            [
+              76.2015,
+              30.7435
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_177",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_178",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.203,
+              30.7435
+            ],
+            [
+              76.2045,
+              30.7435
+            ],
+            [
+              76.2045,
+              30.7422
+            ],
+            [
+              76.203,
+              30.7422
+            ],
+            [
+              76.203,
+              30.7435
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_178",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_179",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2045,
+              30.7435
+            ],
+            [
+              76.206,
+              30.7435
+            ],
+            [
+              76.206,
+              30.7422
+            ],
+            [
+              76.2045,
+              30.7422
+            ],
+            [
+              76.2045,
+              30.7435
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_179",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_180",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.206,
+              30.7435
+            ],
+            [
+              76.2075,
+              30.7435
+            ],
+            [
+              76.2075,
+              30.7422
+            ],
+            [
+              76.206,
+              30.7422
+            ],
+            [
+              76.206,
+              30.7435
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_180",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_181",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2075,
+              30.7435
+            ],
+            [
+              76.209,
+              30.7435
+            ],
+            [
+              76.209,
+              30.7422
+            ],
+            [
+              76.2075,
+              30.7422
+            ],
+            [
+              76.2075,
+              30.7435
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_181",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_182",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.209,
+              30.7435
+            ],
+            [
+              76.2105,
+              30.7435
+            ],
+            [
+              76.2105,
+              30.7422
+            ],
+            [
+              76.209,
+              30.7422
+            ],
+            [
+              76.209,
+              30.7435
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_182",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_183",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1895,
+              30.7422
+            ],
+            [
+              76.191,
+              30.7422
+            ],
+            [
+              76.191,
+              30.7409
+            ],
+            [
+              76.1895,
+              30.7409
+            ],
+            [
+              76.1895,
+              30.7422
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_183",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_184",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.191,
+              30.7422
+            ],
+            [
+              76.1925,
+              30.7422
+            ],
+            [
+              76.1925,
+              30.7409
+            ],
+            [
+              76.191,
+              30.7409
+            ],
+            [
+              76.191,
+              30.7422
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_184",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_185",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1925,
+              30.7422
+            ],
+            [
+              76.194,
+              30.7422
+            ],
+            [
+              76.194,
+              30.7409
+            ],
+            [
+              76.1925,
+              30.7409
+            ],
+            [
+              76.1925,
+              30.7422
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_185",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_186",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.194,
+              30.7422
+            ],
+            [
+              76.1955,
+              30.7422
+            ],
+            [
+              76.1955,
+              30.7409
+            ],
+            [
+              76.194,
+              30.7409
+            ],
+            [
+              76.194,
+              30.7422
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_186",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_187",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1955,
+              30.7422
+            ],
+            [
+              76.197,
+              30.7422
+            ],
+            [
+              76.197,
+              30.7409
+            ],
+            [
+              76.1955,
+              30.7409
+            ],
+            [
+              76.1955,
+              30.7422
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_187",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_188",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.197,
+              30.7422
+            ],
+            [
+              76.1985,
+              30.7422
+            ],
+            [
+              76.1985,
+              30.7409
+            ],
+            [
+              76.197,
+              30.7409
+            ],
+            [
+              76.197,
+              30.7422
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_188",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_189",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1985,
+              30.7422
+            ],
+            [
+              76.2,
+              30.7422
+            ],
+            [
+              76.2,
+              30.7409
+            ],
+            [
+              76.1985,
+              30.7409
+            ],
+            [
+              76.1985,
+              30.7422
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_189",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_190",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2,
+              30.7422
+            ],
+            [
+              76.2015,
+              30.7422
+            ],
+            [
+              76.2015,
+              30.7409
+            ],
+            [
+              76.2,
+              30.7409
+            ],
+            [
+              76.2,
+              30.7422
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_190",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_191",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2015,
+              30.7422
+            ],
+            [
+              76.203,
+              30.7422
+            ],
+            [
+              76.203,
+              30.7409
+            ],
+            [
+              76.2015,
+              30.7409
+            ],
+            [
+              76.2015,
+              30.7422
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_191",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_192",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.203,
+              30.7422
+            ],
+            [
+              76.2045,
+              30.7422
+            ],
+            [
+              76.2045,
+              30.7409
+            ],
+            [
+              76.203,
+              30.7409
+            ],
+            [
+              76.203,
+              30.7422
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_192",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_193",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2045,
+              30.7422
+            ],
+            [
+              76.206,
+              30.7422
+            ],
+            [
+              76.206,
+              30.7409
+            ],
+            [
+              76.2045,
+              30.7409
+            ],
+            [
+              76.2045,
+              30.7422
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_193",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_194",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.206,
+              30.7422
+            ],
+            [
+              76.2075,
+              30.7422
+            ],
+            [
+              76.2075,
+              30.7409
+            ],
+            [
+              76.206,
+              30.7409
+            ],
+            [
+              76.206,
+              30.7422
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_194",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_195",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2075,
+              30.7422
+            ],
+            [
+              76.209,
+              30.7422
+            ],
+            [
+              76.209,
+              30.7409
+            ],
+            [
+              76.2075,
+              30.7409
+            ],
+            [
+              76.2075,
+              30.7422
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_195",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ZONE_196",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.209,
+              30.7422
+            ],
+            [
+              76.2105,
+              30.7422
+            ],
+            [
+              76.2105,
+              30.7409
+            ],
+            [
+              76.209,
+              30.7409
+            ],
+            [
+              76.209,
+              30.7422
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "ZONE_196",
+        "area_acres": 5.1,
+        "target_pest": "Early Fungal Blight (Pre-Symptomatic)",
+        "prescribed_chemical": "None (Zero Chemical Application)",
+        "target_rate_l_per_acre": 0.0,
+        "target_rate_l_per_ha": 0.0,
+        "total_zone_volume_liters": 0.0,
+        "tier": "Tier 1: Healthy Foliage",
+        "color": "#10b981"
+      }
+    }
+  ]
+}
